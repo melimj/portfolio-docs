@@ -41,4 +41,4 @@ Organised by the function numbers in the [Basic design: ohmymoney money carousel
 | T-08 | F-06 | Schedule check | No problems with time, duplicates, order, page count or errors |
 | T-09 | F-07 | Publishing record | Only published posts are recorded, with no repeated numbers |
 | T-10 | F-01 | Topic schedule | Each date gets 5 posts in schedule order; with less than 4 days left, non-duplicate topics are added |
-| T-11 | F-02 | Perks and events | Based on the organiser's official page; still valid the day after posting, with deadline and conditions; no solicitation or stock mentions in financial campaigns |
+| T-11 | F-02 | Perks and events | Based on the organiser's official page; nationwide, not limited to a region or store; still valid the day after posting, with deadline and conditions; no solicitation or stock mentions in financial campaigns |

@@ -51,7 +51,7 @@ stateDiagram-v2
 
 ### 4.1 Topic calendar (F-01)
 
-Up to one post a day, in the news or summary-sheet slot, covers things people lose out on if they don't know about them: grants, refunds and deductions that must be claimed, public and commercial perks and events, and campaigns by financial firms.
+Up to one post a day, in the news or summary-sheet slot, covers things people lose out on if they don't know about them: grants, refunds and deductions that must be claimed, public and commercial perks and events, and campaigns by financial firms. Only things usable anywhere in Japan are covered (nationwide stores, online shops that deliver nationwide, national schemes), not region-limited ones; sale and campaign posts show several brands side by side.
 
 Works from the earliest empty slot. With under four days left, seven more days of topics are added and GPT checks duplication, audience fit and rule violations.
 

@@ -29,7 +29,7 @@ flowchart LR
 
 | No. | Function | Description |
 | --- | --- | --- |
-| F-01 | Topic management | Topics by date; add 7 days' worth when running low. Up to one post a day on grants, refunds, perks and events that people lose out on if they don't know about them |
+| F-01 | Topic management | Topics by date; add 7 days' worth when running low. Up to one post a day on grants, refunds, perks and events that people lose out on if they don't know about them (nationwide only) |
 | F-02 | Script writing | Draft from verified facts only, then check again |
 | F-03 | Image production | Put the script JSON into a template, output 4 pages, check overflow and overlap |
 | F-04 | Review | Check numbers, facts, text and rules, and save the result |
