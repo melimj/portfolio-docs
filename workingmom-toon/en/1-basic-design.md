@@ -1,0 +1,96 @@
+[Index](../../README.md) · [한국어](../ko/1-basic-design.md) · [日本語](../ja/1-basic-design.md) · English
+
+Basic design · [Detailed design](2-detailed-design.md) · [Test items](3-test-items.md)
+
+# Basic design: Tokyo Working Mom Toon
+
+As of 2026-12-30. Written after the build, from the actual working instructions.
+
+Test items: [Test items: Tokyo Working Mom Toon](3-test-items.md)
+
+## ① System overview
+
+| Item | Detail |
+| --- | --- |
+| Purpose | Draw a day of working and raising a child in Tokyo as an Instagram comic |
+| Audience | People who read relatable comics on Instagram |
+| In scope | Script, images, review, Instagram scheduling, publish check and results record |
+| Out of scope | Instant publishing, deleting posts, comments and DMs, account settings, payments. No real names, school, company or detailed address |
+| Publishing | Mon, Wed and Fri at 06:00 (Japan time) |
+
+## ② System configuration
+
+```mermaid
+flowchart LR
+  M["Story notes<br>a person"] --> A["① Script<br>Claude"] --> B["② Images<br>Google Flow, Canva"] --> C["③ Review<br>Claude"] --> D["④ Scheduling<br>Buffer"] --> E["⑤ Results record<br>Buffer, Notion"]
+  S[("status.json")] -.read and write.- A
+  S -.-> B
+  S -.-> C
+  S -.-> D
+  S -.-> E
+```
+
+## ③ Function list
+
+| No. | Function | Description |
+| --- | --- | --- |
+| F-01 | Story note management | Use real events written by a person, in number order |
+| F-02 | Script writing | Write scenes, lines and caption for each page |
+| F-03 | Image generation | Generate each page using episode 1 as the reference |
+| F-04 | Review | Check Korean text, characters, art, files and personal data |
+| F-05 | Instagram scheduling | Schedule the next free Mon, Wed or Fri and check status and order |
+| F-06 | Results record | Add to the results table after publishing, record numbers 7 days later |
+| F-07 | Response summary | Note three improvements for the next episode |
+| F-08 | Low-stock alert | Notify when no story notes are left |
+
+## ④ Processing flow and schedule
+
+| Session | Start | Takes | Leaves |
+| --- | --- | --- | --- |
+| ① Script | Mon, Wed, Sat 22:00 | New episode | Script done |
+| ② Images | Daily except Fri, 22:30 | Script done | Images done |
+| ③ Review | Daily except Fri, 23:10 | Images done | Review done |
+| ④ Scheduling | Daily except Fri, 23:35 | Review done | Scheduled |
+| ⑤ Results record | Mon, Wed, Fri 06:30 | Scheduled or published | Published |
+
+- The night before publishing is spare time for finishing earlier work.
+- One failed review sends the episode back to the relevant step; two failures put it on hold with a notice.
+
+## ⑥ Output design
+
+| Item | Detail |
+| --- | --- |
+| Format | 4:5 vertical carousel, 5 to 7 pages (episode 1 is a single cover) |
+| Art style | Watercolour and coloured pencil on cream paper |
+| Characters | Rabbit mum, bear dad, chick daughter, with fixed clothes and props |
+| Text | Up to three items per page including speech bubbles, about 15 characters each |
+| Caption | About 5 hashtags, alt text for each page |
+| Files | Numbered from 01, 8 MB or less per page |
+
+## ⑦ Data design
+
+| Data | Holds |
+| --- | --- |
+| Story note list | Number, original note, waiting or used |
+| Script file | Lines, scene and composition per page, caption |
+| Status file (`status.json`) | Progress, page count, redraw count, failed reviews, post ID, scheduled time |
+| Review record | Result per item, engagement numbers |
+| Results per episode (Notion table) | Title, episode, date, pages, image tool, link, engagement numbers |
+
+## ⑧ External interfaces
+
+| Service | Exchanged | If unavailable |
+| --- | --- | --- |
+| Google Flow | Generate pages with the reference art | Canva when limits or credits run out (untested Manus is skipped) |
+| Canva | Image generation and full-size export | Stop and notify |
+| Buffer | Schedule images and caption, read status and numbers | Schedule directly on Instagram (multi-page scheduling is untested, so held) |
+| Notion | Read story notes, write the results table | Reading: continue from the file only. Writing: next run |
+
+## ⑨ Non-functional and operations design
+
+- <b>Cost:</b> free limits only. No payments or credit purchases
+- <b>Quality:</b> no person checks before publishing, so anything doubtful fails
+- <b>Duplicate prevention:</b> check for a post on the same day or with the same caption before scheduling. If the response is unclear, don't create again
+- <b>Retry limit:</b> up to 3 redraws per page
+- <b>Stop conditions:</b> signed out, screen error, account name mismatch, safety filter
+- <b>Privacy:</b> family story notes are not copied to public pages
