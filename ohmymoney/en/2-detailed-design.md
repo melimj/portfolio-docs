@@ -4,7 +4,7 @@
 
 # Detailed design: ohmymoney money carousels
 
-As of 2026-12-30. Written from the actual code and instructions.
+As of 2026-12-31. Written from the actual code and instructions.
 
 ## 1. About this document
 
@@ -13,7 +13,7 @@ As of 2026-12-30. Written from the actual code and instructions.
 | Scope | Topic calendar, script, rendering, review, scheduling, reconciliation, record |
 | Basic design | [Basic design: ohmymoney money carousels](1-basic-design.md) |
 | Tests | [Test items: ohmymoney money carousels](3-test-items.md) |
-| Revision | Version 1 (2026-12-30) |
+| Revision | Version 2 (2026-12-31): added perks and events as a topic type |
 
 ## 2. Modules and files
 
@@ -51,12 +51,16 @@ stateDiagram-v2
 
 ### 4.1 Topic calendar (F-01)
 
+Up to one post a day, in the news or summary-sheet slot, covers things people lose out on if they don't know about them: grants, refunds and deductions that must be claimed, public and commercial perks and events, and campaigns by financial firms.
+
 Works from the earliest empty slot. With under four days left, seven more days of topics are added and GPT checks duplication, audience fit and rule violations.
 
 ### 4.2 Script (F-02)
 
 1. Claude verifies numbers and conditions against primary sources such as government offices and the Bank of Japan. Topics that cannot be verified are skipped.
 2. Only verified facts are given to GPT for a draft, run in an empty folder, read-only, without web search.
+For perks and events, the organiser's official page is the primary source. Only offers still valid the day after posting are used. Financial campaigns are described by their conditions only, with no encouragement to sign up or invest.
+
 3. Claude reviews with a checklist: numbers, reference date, source, terms, Japanese, length, no investment advice.
 
 ### 4.3 Rendering (F-03)
@@ -137,7 +141,7 @@ Claude never reviews, even when it wrote the script. Buffer is used for scheduli
 | Processing | Test numbers |
 | --- | --- |
 | 4.1 Topic calendar | T-10 |
-| 4.2 Script | T-01, T-02 |
+| 4.2 Script | T-01, T-02, T-11 |
 | 4.3 Rendering | T-03 |
 | 4.4 GPT review | T-04, T-05, T-06 |
 | 4.5 Scheduling | T-07 |

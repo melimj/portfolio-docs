@@ -4,7 +4,7 @@ Basic design · [Detailed design](2-detailed-design.md) · [Test items](3-test-i
 
 # Basic design: ohmymoney money carousels
 
-As of 2026-12-30. Written after the build, from the actual code and working instructions.
+As of 2026-12-31. Written after the build, from the actual code and working instructions.
 
 Test items: [Test items: ohmymoney money carousels](3-test-items.md)
 
@@ -22,14 +22,14 @@ Test items: [Test items: ohmymoney money carousels](3-test-items.md)
 
 ```mermaid
 flowchart LR
-  P["Primary sources<br>government, Bank of Japan"] --> A["① Script<br>GPT drafts, Claude checks"] --> B["② Production<br>Node.js, Chrome"] --> C["③ Review<br>GPT"] --> D["④ Schedule and check<br>Buffer"] --> E["⑤ Publishing record<br>Notion"]
+  P["Primary sources<br>government, Bank of Japan, organisers"] --> A["① Script<br>GPT drafts, Claude checks"] --> B["② Production<br>Node.js, Chrome"] --> C["③ Review<br>GPT"] --> D["④ Schedule and check<br>Buffer"] --> E["⑤ Publishing record<br>Notion"]
 ```
 
 ## ③ Function list
 
 | No. | Function | Description |
 | --- | --- | --- |
-| F-01 | Topic management | Topics by date; add 7 days' worth when running low |
+| F-01 | Topic management | Topics by date; add 7 days' worth when running low. Up to one post a day on grants, refunds, perks and events that people lose out on if they don't know about them |
 | F-02 | Script writing | Draft from verified facts only, then check again |
 | F-03 | Image production | Put the script JSON into a template, output 4 pages, check overflow and overlap |
 | F-04 | Review | Check numbers, facts, text and rules, and save the result |
@@ -85,7 +85,7 @@ The scheduling job runs four times a day. Each run does the following in order.
 
 ## ⑨ Non-functional and operations design
 
-- <b>Accuracy:</b> numbers are verified against primary sources, with the source and reference date shown
+- <b>Accuracy:</b> numbers are verified against primary sources, with the source and reference date shown. Perks and events are checked on the organiser's official page, with deadline and conditions shown
 - <b>Separation of roles:</b> the maker (Claude) and the reviewer (GPT) are different. Review results are never written by hand
 - <b>Change detection:</b> if images or caption change after review, the post is not scheduled
 - <b>Retry limit:</b> up to 2 fixes and re-reviews after a fail, then hold the post
