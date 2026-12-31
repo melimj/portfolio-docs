@@ -14,8 +14,8 @@ Test items: [Test items: Songi's Bedtime Stories](3-test-items.md)
 | --- | --- |
 | Purpose | Make videos of original stories for children to watch before going to sleep |
 | Audience | Children aged 4 to 7 and their parents |
-| In scope | Story, pictures, narration, video assembly, review and preparing the YouTube upload |
-| Out of scope | Publishing without a person's approval, payments. No stories that resemble existing ones |
+| In scope | Story, pictures, narration, video assembly, review, and preparing and scheduling the YouTube upload |
+| Out of scope | Payments or immediate publishing without a person's approval. No stories that resemble existing ones |
 | Publishing | Saturdays at 20:00 (Japan time), three a month. From episode 2, a video that passes review is scheduled without approval (nothing scheduled for real yet) |
 
 ## ② System configuration

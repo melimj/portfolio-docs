@@ -10,10 +10,10 @@ As of 2027-01-01. Written from the actual instructions and programs. Automated p
 
 | Item | Content |
 | --- | --- |
-| Scope | Story, pictures, narration, video assembly, video review, upload preparation, stage handover |
+| Scope | Story, pictures, narration, video assembly, video review, upload preparation, scheduled publishing, stage handover |
 | Basic design | F-01 to F-09 in the [Basic design: Songi's Bedtime Stories](1-basic-design.md) |
 | Tests | [Test items: Songi's Bedtime Stories](3-test-items.md) |
-| Revision | Version 2 (2027-01-01). Added automated production |
+| Revision | Version 3 (2027-01-01). Changed to scheduling on YouTube without approval, and added the upload methods |
 
 ## 2. Modules and files
 
@@ -24,13 +24,16 @@ As of 2027-01-01. Written from the actual instructions and programs. Automated p
 | Instructions | automation/README.md, automation/steps/ | Order of automated production and instructions for each stage |
 | Program | storyvideo.py | Combines pictures, narration and subtitles into a video |
 | Program | automation/songi.py | Names the next task, checks results and records status |
+| Program | automation/serve\_video.py | Temporary server for uploading large videos |
+| Program | automation/upload\_youtube.py | Alternative that uploads and schedules through a dedicated Chrome |
 | Tests | test\_storyvideo.py | 6 automated tests |
 | Tests | automation/test\_songi.py | 8 automated tests |
+| Tests | automation/test\_upload.py | 8 automated tests |
 | Ideas | automation/topics.md | Ideas for coming stories |
 | Episode | episodes/epNN/ | story.md, picture, audio and text per scene, reference art, status file |
 | Sample | sample/ | Three short scenes for checking the assembly |
 
-Both programs use only the Python standard library and ffmpeg.
+The programs run on the Python standard library and ffmpeg. Only upload\_youtube.py also needs Playwright.
 
 ## 3. How it runs
 
@@ -47,9 +50,8 @@ flowchart LR
 | --- | --- |
 | next | Names the one task to do now |
 | start | Takes on a stage and counts the attempt |
-| done | Checks the results and, if they pass, names the next stage |
+| done | Checks the results and, if they pass, names the next stage. In stage 4 it also takes and records the video address and publishing time |
 | stop | Records why it stopped. An episode that cannot be saved is put on hold |
-| posted | Records the address and time once the video is scheduled on YouTube |
 
 ## 4. Processing
 
@@ -110,7 +112,7 @@ These items are checked at the end of each stage. If the check fails, the next s
 | 1 Script and voice | 8 to 15 scenes, text length, scene numbers matching story.md, one audio file of at least 1 s per scene |
 | 2 Pictures | One picture per scene, 16:9, at least 1280 wide |
 | 3 Video assembly and review | Size, sound and length of the wide and tall videos, and that they are newer than the pictures, audio and text |
-| 4 YouTube scheduling | Title, description, tags, scheduled time, thumbnail |
+| 4 YouTube scheduling | Title, description, tags, scheduled time, thumbnail. YouTube video address, and that the publishing time is not past and not used by another episode |
 
 An automated run starts a new episode only when:
 
@@ -167,6 +169,7 @@ The shared quota ledger is checked before generating, and usage is recorded afte
 | Another session is working | Leave it alone and end. If no file changes for 30 minutes, treat it as stopped and take over |
 | The same stage stops 3 times in a day | No more attempts that day |
 | Signed out, limit reached, unfamiliar screen, safety filter | Record the reason, stop and notify |
+| The same video is already in YouTube Studio | Do not upload another |
 | An episode without a status file (episode 1) | Automated runs leave it alone |
 
 ## 9. Test mapping
@@ -179,5 +182,5 @@ The shared quota ledger is checked before generating, and usage is recorded afte
 | 4.4 Video assembly | T-06 to T-11 |
 | 4.5 Video review | T-12 |
 | 4.6 Upload preparation | T-13 |
-| 4.7 Scheduled publishing | T-14 |
+| 4.7 Scheduled publishing | T-14, T-23, T-24 |
 | 4.8 Stage handover | T-16 to T-22 |
