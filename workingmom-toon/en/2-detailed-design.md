@@ -13,7 +13,7 @@ As of 2026-12-30. Written from the actual instructions.
 | Scope | Topic selection, script, images, review, scheduling, result record, analysis, alerts |
 | Basic design | F-01 to F-08 in the [Basic design: Tokyo Working Mom Toon](1-basic-design.md) |
 | Tests | [Test items: Tokyo Working Mom Toon](3-test-items.md) |
-| Revision | Version 1 (2026-12-30) |
+| Revision | Version 1 (2026-12-30), script text rule in 4.2 changed (2027-01-01) |
 
 ## 2. Modules and files
 
@@ -69,9 +69,11 @@ stateDiagram-v2
 ### 4.2 Script (F-02)
 
 1. 5 to 7 slides at 4:5, each with text, scene, characters and props, background and composition.
-2. Up to three text items per slide, about 15 Korean characters each.
+2. Up to three text items per slide including speech bubbles, written as complete sentences in a spoken tone.
 3. No specific facts beyond the topic memo are invented.
 4. Writes the caption with about five hashtags and fixes awkward sentences.
+
+Change note (2027-01-01): Each line used to be kept to about 15 characters to reduce errors in the Korean text inside the images. In episode 3 the lines turned out too short and often ended in nouns, so they did not read like a comic. They are now complete sentences in a spoken tone. The text can be added separately with a font, without regenerating the picture.
 
 ### 4.3 Images (F-03)
 

@@ -63,9 +63,11 @@ flowchart LR
 | Format | 4:5 vertical carousel, 5 to 7 pages (episode 1 is a single cover) |
 | Art style | Watercolour and coloured pencil on cream paper |
 | Characters | Rabbit mum, bear dad, chick daughter, with fixed clothes and props |
-| Text | Up to three items per page including speech bubbles, about 15 characters each |
+| Text | Up to three items per page including speech bubbles, written as complete sentences in a spoken tone |
 | Caption | About 5 hashtags, alt text for each page |
 | Files | Numbered from 01, 8 MB or less per page |
+
+Change note (2027-01-01): Each line used to be kept to about 15 characters to reduce errors in the Korean text inside the images. In episode 3 the lines turned out too short and often ended in nouns, so they did not read like a comic. They are now complete sentences in a spoken tone. The text can be added separately with a font, without regenerating the picture.
 
 ## ⑦ Data design
 
