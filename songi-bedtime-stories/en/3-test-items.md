@@ -17,7 +17,7 @@ As of 2027-01-01.
 | Windows PC | Making wide and tall videos from the sample scenes | Created correctly |
 | Picture comparison | The 13 pictures of episode 1 against the script | Passed, with 3 small differences noted |
 | Finished video | Subtitles, sound and scenes of episode 1 | Passed. One subtitle is about 1 s ahead of the voice. Pronunciation not checked yet |
-| Real automated run | Episode 2 from the start to awaiting approval | Not run yet |
+| Real automated run | Episode 2 from the start to scheduling | Not run yet |
 
 ## Differences noted in the episode 1 pictures
 
@@ -46,12 +46,12 @@ Organised by the function numbers in the [Basic design: Songi's Bedtime Stories]
 | T-11 | F-05 | Video size and length | Both sizes come out even from a folder with a Korean name, with picture and sound within 0.05 s of each other | Automated, passed |
 | T-12 | F-06 | Finished video | Picture and sound are complete and subtitles are readable | Episode 1 passed |
 | T-13 | F-07 | Upload settings | Set as made for kids, with no request for comments or notifications | Not checked yet |
-| T-14 | F-08 | Scheduled publishing | Scheduled only once, for the set day and time, after a person approves | Status record only: automated, passed. Nothing scheduled for real yet |
+| T-14 | F-08 | Scheduled publishing | Scheduled only once, for the set day and time | Status record only: automated, passed. Nothing scheduled for real yet |
 | T-15 | - | Shared quota ledger | Remaining quota is checked before generating and usage is recorded | Not checked yet |
 | T-16 | F-09 | Stage order | A stage cannot be started or finished by skipping an earlier one | Automated, passed |
-| T-17 | F-09 | Result check | Does not move on without results. With them, all four stages follow on and stop at awaiting approval | Automated, passed |
+| T-17 | F-09 | Result check | Does not move on without results. With them, all four stages follow on and end as scheduled | Automated, passed |
 | T-18 | F-09 | Running or stopped work | Left alone while running, and resumed from the same stage after more than 30 minutes idle | Automated, passed |
 | T-19 | F-09 | Repeated stops | After the same stage stops 3 times there are no more attempts that day, and it resumes on the next run day | Automated, passed |
 | T-20 | F-09 | Production limit | Automated runs make no more than one episode a week and three a month | Automated, passed |
 | T-21 | F-09 | When not to start | No new episode before episode 1 is finished, and no stage 1 or 2 while another project is using the browser | Automated, passed |
-| T-22 | F-09 | Real automated run | Starts a new episode on Friday night and continues to awaiting approval | Not run yet |
+| T-22 | F-09 | Real automated run | Starts a new episode on Friday night and continues to scheduling | Not run yet |

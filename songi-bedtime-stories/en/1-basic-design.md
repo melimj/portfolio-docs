@@ -16,7 +16,7 @@ Test items: [Test items: Songi's Bedtime Stories](3-test-items.md)
 | Audience | Children aged 4 to 7 and their parents |
 | In scope | Story, pictures, narration, video assembly, review and preparing the YouTube upload |
 | Out of scope | Publishing without a person's approval, payments. No stories that resemble existing ones |
-| Publishing | Planned: Saturdays at 20:00 (Japan time), three a month. Uploads and scheduling happen only after a person approves |
+| Publishing | Saturdays at 20:00 (Japan time), three a month. From episode 2, a video that passes review is scheduled without approval (nothing scheduled for real yet) |
 
 ## ② System configuration
 
@@ -24,7 +24,7 @@ Test items: [Test items: Songi's Bedtime Stories](3-test-items.md)
 flowchart LR
   S["Friday night runs<br>start after episode 1"] -.-> A["① Story<br>Copilot, GPT"] --> B["② Story review<br>Claude"] --> C["③ Pictures<br>Google Flow"] --> E["⑤ Video assembly<br>Python, ffmpeg"]
   B --> D["④ Narration<br>Fish Audio"] --> E
-  E --> F["⑥ Video review<br>Claude"] --> G["⑦ Upload preparation<br>Claude"] -. after approval .-> H["⑧ Scheduled publishing<br>YouTube"]
+  E --> F["⑥ Video review<br>Claude"] --> G["⑦ Upload preparation<br>Claude"] --> H["⑧ Scheduled publishing<br>YouTube"]
 ```
 
 ## ③ Function list
@@ -38,7 +38,7 @@ flowchart LR
 | F-05 | Video assembly | Combine pictures, narration and subtitles into wide and tall videos |
 | F-06 | Video review | Check picture, sound, subtitles and scenes |
 | F-07 | Upload preparation | Prepare the title, description, tags, thumbnail and made-for-kids setting |
-| F-08 | Scheduled publishing (not run yet) | Once a person approves, schedule on YouTube for a set day and time |
+| F-08 | Scheduled publishing (not run yet) | Schedule episodes that pass review on YouTube for a set day and time |
 | F-09 | Stage handover (not run yet) | Move to the next stage without asking once the results pass a check, and resume from the same stage after a stop |
 
 ## ④ Processing flow and progress
@@ -59,7 +59,7 @@ For episode 1, a person started each step. From episode 2, one session carries o
 | 1 Script and voice | ①, ②, ④ | Script in progress → Script done |
 | 2 Pictures | ③ | Pictures in progress → Pictures done |
 | 3 Video assembly and review | ⑤, ⑥ | Video in progress → Video done |
-| 4 YouTube scheduling | ⑦, then ⑧ once a person approves | Upload in progress → Awaiting approval → Scheduled |
+| 4 YouTube scheduling | ⑦, ⑧ | Upload in progress → Scheduled |
 
 Runs are set for Fridays at 20:00, 21:00, 22:00 and 23:00 (Japan time). The 20:00 run starts a new episode and the others resume one that stopped. New episodes start only after episode 1 is finished.
 
@@ -92,13 +92,13 @@ Runs are set for Fridays at 20:00, 21:00, 22:00 and 23:00 (Japan time). The 20:0
 | Copilot | Writes the story and picture prompts | GPT writes the story, only when the limit is reached. Stop and notify if signed out or on a screen error |
 | Google Flow | Generates scenes from the reference art | Continue on the previous model if it is free. Stop and notify if that is blocked too |
 | Fish Audio | Generates the narration for each scene | Stop without generating if free credits run short |
-| YouTube | Upload and scheduling of approved videos | Nothing uploaded yet. Stop and notify on identity checks or unfamiliar screens |
+| YouTube | Video upload and scheduling | Checked with a private upload of episode 1. Nothing scheduled yet. Stop and notify if signed out or on an unfamiliar screen |
 
 ## ⑨ Non-functional and operations design
 
 - <b>Cost:</b> made within free limits. Any payment is a person's decision
 - <b>Voice licence:</b> the free voice is for non-commercial use, so videos using it are not monetised. Monetising would need a different voice, which is undecided
-- <b>Human approval:</b> uploading, scheduling and publishing on YouTube happen only after a person approves that episode
+- <b>Human approval:</b> scheduling for Saturday 20:00 needs none. Publishing immediately, deleting or editing uploaded videos, and payments need a person's approval
 - <b>Production limit:</b> automated runs make at most one episode a week and three a month
 - <b>Stopping and resuming:</b> stop and notify when signed out, at a limit, on an unfamiliar screen or at a safety filter. If no file changes for 30 minutes the next run takes over, and each stage is tried at most 3 times a day
 - <b>Avoiding clashes:</b> stages 1 and 2 do not start while another project is using the same browser

@@ -40,7 +40,7 @@ Both programs use only the Python standard library and ffmpeg.
 
 ```mermaid
 flowchart LR
-  A["1 Script and voice<br>in progress"] -->|check passed| B["2 Pictures<br>in progress"] -->|check passed| C["3 Video assembly and review<br>in progress"] -->|check passed| D["4 YouTube scheduling<br>in progress"] -->|check passed| E["Awaiting approval"] -. person approves .-> F["Scheduled"]
+  A["1 Script and voice<br>in progress"] -->|check passed| B["2 Pictures<br>in progress"] -->|check passed| C["3 Video assembly and review<br>in progress"] -->|check passed| D["4 YouTube scheduling<br>in progress"] -->|check passed| E["Scheduled"]
 ```
 
 | songi.py command | What it does |
@@ -49,7 +49,7 @@ flowchart LR
 | start | Takes on a stage and counts the attempt |
 | done | Checks the results and, if they pass, names the next stage |
 | stop | Records why it stopped. An episode that cannot be saved is put on hold |
-| posted | Records the address and time once a person has approved and the video is scheduled on YouTube |
+| posted | Records the address and time once the video is scheduled on YouTube |
 
 ## 4. Processing
 
@@ -85,20 +85,21 @@ flowchart LR
 
 ### 4.5 Video review (F-06)
 
-A video fails when picture or sound is missing, subtitles cannot be read, or a character or scene clearly differs from the script. Small differences are noted and passed. A program cannot check pronunciation or subtitle timing, so a person is asked to listen when approval is requested.
+A video fails when picture or sound is missing, subtitles cannot be read, or a character or scene clearly differs from the script. Small differences are noted and passed. A program cannot check pronunciation or subtitle timing, so the scheduling report says they were not checked.
 
 ### 4.6 Upload preparation (F-07)
 
 1. Writes the title, description, tags and scheduled time in upload.md and makes the thumbnail.
-2. Once the check passes, sets the status to awaiting approval, shows everything to a person and ends. YouTube is not opened up to this point.
+2. Once the check passes, moves straight on to scheduling.
 
 ### 4.7 Scheduled publishing (F-08)
 
 The instructions are ready, but nothing has been scheduled for real yet.
 
-1. Starts only after a person approves that episode.
-2. Uploads the wide video, sets it as made for kids and schedules it for the approved time. The tall video goes up only when a person asks for it.
-3. Checks the scheduled list again and sets the status to scheduled.
+1. Starts without approval, only for episodes that passed the stage 3 review (episode 1 excluded).
+2. Uploads the wide video, sets it as made for kids and schedules it for the next free Saturday at 20:00. It never publishes immediately.
+3. The file attach tool accepts up to 10MB, so the video is compressed with two-pass H.265. If it is still 10MB or more, a temporary server open only inside this computer passes it on. Both ways were checked with a private upload of episode 1.
+4. Checks the scheduled list again and sets the status to scheduled.
 
 ### 4.8 Stage handover (F-09)
 
@@ -138,7 +139,7 @@ An automated run starts a new episode only when:
 | GPT | Second choice for stories | Only when Copilot reaches its limit |
 | Google Flow | Pictures | Image quota shared with other projects |
 | Fish Audio | Narration | Free credits only. The free voice is for non-commercial use |
-| YouTube | Upload and scheduling (not run yet) | Made-for-kids setting, only after a person approves |
+| YouTube | Upload and scheduling (scheduling not run yet) | Made-for-kids setting, never publishes immediately |
 
 The shared quota ledger is checked before generating, and usage is recorded afterwards.
 
