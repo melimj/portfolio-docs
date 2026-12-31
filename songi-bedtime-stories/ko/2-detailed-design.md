@@ -24,11 +24,11 @@
 | 지침 | automation/README.md, automation/steps/ | 자동 제작의 순서와 단계별 지침 |
 | 프로그램 | storyvideo.py | 그림, 낭독, 자막을 영상으로 합치기 |
 | 프로그램 | automation/songi.py | 할 일 안내, 결과 검사, 상태 기록 |
-| 프로그램 | automation/serve\_video.py | 큰 영상을 올릴 때 쓰는 임시 서버 |
+| 프로그램 | automation/serve\_video.py | 원본을 그대로 넘기는 임시 서버. 1편에서 시험 |
 | 프로그램 | automation/upload\_youtube.py | 전용 Chrome으로 올리고 예약하는 대체 방법 |
 | 테스트 | test\_storyvideo.py | 자동 테스트 6개 |
 | 테스트 | automation/test\_songi.py | 자동 테스트 8개 |
-| 테스트 | automation/test\_upload.py | 자동 테스트 8개 |
+| 테스트 | automation/test\_upload.py | 자동 테스트 9개 |
 | 소재 | automation/topics.md | 다음 이야기 후보 |
 | 회차 | episodes/epNN/ | story.md, 장면별 그림·음성·글, 기준 그림, 상태 파일 |
 | 샘플 | sample/ | 합성 확인용 짧은 장면 3개 |
@@ -100,8 +100,8 @@ flowchart LR
 
 1. 3단계 검수를 통과한 편만 승인 없이 시작합니다(1편 제외).
 2. 가로 영상을 올리고 아동용으로 설정한 뒤, 가장 가까운 빈 토요일 20:00에 예약합니다. 바로 공개는 하지 않습니다.
-3. 파일 첨부 도구는 10MB까지라 H.265 2패스로 압축해 올립니다. 압축해도 10MB 이상이면 이 컴퓨터 안에서만 열리는 임시 서버로 넘깁니다. 두 방식은 1편 비공개 업로드로 확인했습니다.
-4. 예약 목록에서 다시 확인하고 상태를 예약됨으로 바꿉니다.
+3. 파일 첨부 도구는 10MB까지라 H.265 2패스로 약 9.4MB까지 압축해, Claude 앱의 내장 브라우저로 올립니다. 안 되면 로그인된 업로드 전용 Chrome을 쓰고, 둘 다 안 되면 올리지 않고 알립니다.
+4. 저장한 뒤 예약 시각을 다시 읽어, 맞을 때만 상태를 예약됨으로 바꿉니다.
 
 ### 4.8 단계 이어 가기 (F-09)
 

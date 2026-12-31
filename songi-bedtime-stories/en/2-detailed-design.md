@@ -24,11 +24,11 @@ As of 2027-01-01. Written from the actual instructions and programs. Automated p
 | Instructions | automation/README.md, automation/steps/ | Order of automated production and instructions for each stage |
 | Program | storyvideo.py | Combines pictures, narration and subtitles into a video |
 | Program | automation/songi.py | Names the next task, checks results and records status |
-| Program | automation/serve\_video.py | Temporary server for uploading large videos |
+| Program | automation/serve\_video.py | Temporary server that passes on the original video. Tried with episode 1 |
 | Program | automation/upload\_youtube.py | Alternative that uploads and schedules through a dedicated Chrome |
 | Tests | test\_storyvideo.py | 6 automated tests |
 | Tests | automation/test\_songi.py | 8 automated tests |
-| Tests | automation/test\_upload.py | 8 automated tests |
+| Tests | automation/test\_upload.py | 9 automated tests |
 | Ideas | automation/topics.md | Ideas for coming stories |
 | Episode | episodes/epNN/ | story.md, picture, audio and text per scene, reference art, status file |
 | Sample | sample/ | Three short scenes for checking the assembly |
@@ -100,8 +100,8 @@ The instructions are ready, but nothing has been scheduled for real yet.
 
 1. Starts without approval, only for episodes that passed the stage 3 review (episode 1 excluded).
 2. Uploads the wide video, sets it as made for kids and schedules it for the next free Saturday at 20:00. It never publishes immediately.
-3. The file attach tool accepts up to 10MB, so the video is compressed with two-pass H.265. If it is still 10MB or more, a temporary server open only inside this computer passes it on. Both ways were checked with a private upload of episode 1.
-4. Checks the scheduled list again and sets the status to scheduled.
+3. The file attach tool accepts up to 10MB, so the video is compressed to about 9.4MB with two-pass H.265 and uploaded in the Claude app's built-in browser. If that fails, the dedicated upload Chrome is used when it is signed in. If neither works, nothing is uploaded and a notice is sent.
+4. After saving, reads the scheduled time again and sets the status to scheduled only if it is right.
 
 ### 4.8 Stage handover (F-09)
 

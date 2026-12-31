@@ -14,7 +14,7 @@ As of 2027-01-01.
 | --- | --- | --- |
 | Automated tests: video assembly | Finding files, subtitles, video size and length | All 6 passed |
 | Automated tests: stage handover | Stage order, result checks, resuming, production limits. All four stages with placeholder material | All 8 passed |
-| Automated tests: pre-upload checks | Scheduled time, duplicates, channel, episodes that fail a check. Operating the YouTube screens is not included | All 8 passed |
+| Automated tests: pre-upload checks | Scheduled time, duplicates, channel, episodes that fail a check. Operating the YouTube screens is not included | All 9 passed |
 | Windows PC | Making wide and tall videos from the sample scenes | Created correctly |
 | Picture comparison | The 13 pictures of episode 1 against the script | Passed, with 3 small differences noted |
 | Finished video | Subtitles, sound and scenes of episode 1 | Passed. One subtitle is about 1 s ahead of the voice. Pronunciation not checked yet |
@@ -37,7 +37,7 @@ As of 2027-01-01.
 | Upload the compressed copy with the browser attachment tool | Worked (private draft) |
 | Upload the 184 MB original through the temporary server | File size matched before attaching, upload worked |
 | Is Chrome's local network permission remembered | Yes |
-| Login and channel in the dedicated upload Chrome | Confirmed by reading the screen. Nothing uploaded this way yet |
+| Login and channel in the dedicated upload Chrome | Confirmed by reading the screen, but signed out 14 minutes later. Nothing uploaded this way yet |
 | Switching episode 1 to public | Confirmed public |
 | Setting a schedule time in the browser | Not tested yet |
 
