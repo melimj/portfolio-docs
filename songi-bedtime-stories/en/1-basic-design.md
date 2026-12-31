@@ -4,7 +4,7 @@ Basic design · [Detailed design](2-detailed-design.md) · [Test items](3-test-i
 
 # Basic design: Songi's Bedtime Stories
 
-As of 2027-01-01. The first episode has been made and reviewed, and no video has been published yet. Automated production, to be used from episode 2, is ready but has not been run for real. Anything not settled is marked as planned or undecided. The videos are in Korean.
+As of 2027-01-01. The first episode was published on YouTube on 2027-01-01. Automated production, to be used from episode 2, is ready but has not been run for real. Anything not settled is marked as planned or undecided. The videos are in Korean.
 
 Test items: [Test items: Songi's Bedtime Stories](3-test-items.md)
 
@@ -50,7 +50,7 @@ flowchart LR
 | ④ Narration | Text per scene | One audio file per scene | All 13 done, about 2 min 10 s |
 | ⑤ Video assembly | Pictures, audio, text | Wide and tall videos | Done, 2 min 24 s each |
 | ⑥ Video review | Finished videos | Review result | Passed. A person has not checked the pronunciation yet |
-| ⑦ Upload preparation | Finished videos | Title, description, thumbnail | Draft title, description and tags, plus a thumbnail candidate |
+| ⑦ Upload preparation | Finished videos | Title, description, thumbnail | Published 2027-01-01 |
 
 For episode 1, a person started each step. From episode 2, one session carries out the four stages below in a row without asking. The program and instructions are ready but have not been run for real.
 
