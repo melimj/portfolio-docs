@@ -13,14 +13,14 @@ As of 2026-12-31. Written from the actual code and instructions.
 | Scope | Topic calendar, script, rendering, review, scheduling, reconciliation, record |
 | Basic design | [Basic design: ohmymoney money carousels](1-basic-design.md) |
 | Tests | [Test items: ohmymoney money carousels](3-test-items.md) |
-| Revision | Version 2 (2026-12-31): added perks and events as a topic type |
+| Revision | Version 2 (2026-12-31): added perks and events as a topic type. Version 3 (2027-01-01): two posts a week, one automated run a week |
 
 ## 2. Modules and files
 
 | Layer | File | Role |
 | --- | --- | --- |
 | Instructions | CLAUDE.md, docs/auto-pipeline.md | Rules, tool order, automated run |
-| Topics | content/topics.md | Topics and daily posting calendar |
+| Topics | content/topics.md | Topic list (dates are set by the posting slots) |
 | Script | scripts/number-topic.json and .md | Template text; verified facts and sources |
 | Rendering | design/types/render.mjs, chrome.mjs, style.css | Turns text JSON into 4 PNGs and checks layout |
 | Settings | limits.json, arts.json, people.json | Character limits, art list, person choice |
@@ -29,8 +29,8 @@ As of 2026-12-31. Written from the actual code and instructions.
 
 ## 3. Schedule and states
 
-- Five posts a day (news, payslip reading, salary comparison, reference sheet, everyday life) go out together at 20:00 Japan time.
-- The queue is kept filled three days ahead. The 10 scheduling slots hold two days; the 22:10 run refills after the 20:00 posts.
+- One post goes out on Tue and one on Fri at 20:00 Japan time. The two posts in a week are of different types (news, payslip reading, salary comparison, reference sheet, everyday life), with at most one news post a week.
+- The automated run is once a week, Monday at 20:10. It fills and schedules the empty Tue and Fri slots in the next 8 days (usually 3, at most 3 per run). There are 10 scheduling slots.
 
 ```mermaid
 stateDiagram-v2
@@ -51,9 +51,9 @@ stateDiagram-v2
 
 ### 4.1 Topic calendar (F-01)
 
-Up to one post a day, in the news or summary-sheet slot, covers things people lose out on if they don't know about them: grants, refunds and deductions that must be claimed, public and commercial perks and events, and campaigns by financial firms. Only things usable anywhere in Japan are covered (nationwide stores, online shops that deliver nationwide, national schemes), not region-limited ones; sale and campaign posts show several brands side by side.
+Up to one post a week, as a news or summary-sheet post, covers things people lose out on if they don't know about them: grants, refunds and deductions that must be claimed, public and commercial perks and events, and campaigns by financial firms. Only things usable anywhere in Japan are covered (nationwide stores, online shops that deliver nationwide, national schemes), not region-limited ones; sale and campaign posts show several brands side by side.
 
-Works from the earliest empty slot. With under four days left, seven more days of topics are added and GPT checks duplication, audience fit and rule violations.
+Works from the earliest empty Tue or Fri slot. With fewer than 4 unused valid topics left, 8 more (four weeks' worth) are added and GPT checks duplication, audience fit and rule violations.
 
 ### 4.2 Script (F-02)
 

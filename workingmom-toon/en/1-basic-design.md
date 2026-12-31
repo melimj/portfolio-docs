@@ -16,7 +16,7 @@ Test items: [Test items: Tokyo Working Mom Toon](3-test-items.md)
 | Audience | People who read relatable comics on Instagram |
 | In scope | Script, images, review, Instagram scheduling, publish check and results record |
 | Out of scope | Instant publishing, deleting posts, comments and DMs, account settings, payments. No real names, school, company or detailed address |
-| Publishing | Mon, Wed and Fri at 06:00 (Japan time) |
+| Publishing | Wed and Fri at 06:00 (Japan time) |
 
 ## ② System configuration
 
@@ -38,7 +38,7 @@ flowchart LR
 | F-02 | Script writing | Write scenes, lines and caption for each page |
 | F-03 | Image generation | Generate each page using episode 1 as the reference |
 | F-04 | Review | Check Korean text, characters, art, files and personal data |
-| F-05 | Instagram scheduling | Schedule the next free Mon, Wed or Fri and check status and order |
+| F-05 | Instagram scheduling | Schedule the next free Wed or Fri and check status and order |
 | F-06 | Results record | Add to the results table after publishing, record numbers 7 days later |
 | F-07 | Response summary | Note three improvements for the next episode |
 | F-08 | Low-stock alert | Notify when no story notes are left |
@@ -47,13 +47,14 @@ flowchart LR
 
 | Session | Start | Takes | Leaves |
 | --- | --- | --- | --- |
-| ① Script | Mon, Wed, Sat 22:00 | New episode | Script done |
-| ② Images | Daily except Fri, 22:30 | Script done | Images done |
-| ③ Review | Daily except Fri, 23:10 | Images done | Review done |
-| ④ Scheduling | Daily except Fri, 23:35 | Review done | Scheduled |
-| ⑤ Results record | Mon, Wed, Fri 06:30 | Scheduled or published | Published |
+| ① Script | Mon, Wed 20:00 | New episode | Script done |
+| ② Images | Sun, Mon, Wed 20:30 | Script done | Images done |
+| ③ Review | Sun, Mon, Wed 21:20 | Images done | Review done |
+| ④ Scheduling | Sun, Mon, Wed 21:45 | Review done | Scheduled |
+| ⑤ Results record | Sun, Wed 22:15 | Scheduled or published | Published |
 
-- The night before publishing is spare time for finishing earlier work.
+- Monday night makes Wednesday's episode and Wednesday night makes Friday's. Sunday night is spare time for finishing earlier work.
+- On 2027-01-01 publishing went from three times a week to two and production moved to the evening, so the PC only needs to be on in the evening and the free limits can be shared with the other projects.
 - One failed review sends the episode back to the relevant step; two failures put it on hold with a notice.
 
 ## ⑥ Output design

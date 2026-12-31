@@ -46,15 +46,17 @@ flowchart LR
 
 ## ④ Processing flow and schedule
 
-On publishing days (Tue, Thu, Sat) five sessions each start at a set time. They don't call each other; each picks up from the status file.
+On Tue, Thu and Sat evenings five sessions each start at a set time. They don't call each other; each picks up from the status file. A finished episode is scheduled for 07:00 on the next free publishing day.
+
+On 2027-01-01 production moved from the morning to the evening, so the PC only needs to be on in the evening and the free limits can be shared with the other projects.
 
 | Session | Start | Takes | Leaves |
 | --- | --- | --- | --- |
-| ① Script | 05:00 | New episode | Script done |
-| ② Images | 05:20 | Script done | Images done |
-| ③ Video, compositing, review | 06:05 | Images done | Production done |
-| ④ Instagram scheduling | 07:00 | Production done | Scheduled |
-| ⑤ YouTube | 07:30 | Scheduled | YouTube scheduled |
+| ① Script | 20:00 | New episode | Script done |
+| ② Images | 20:20 | Script done | Images done |
+| ③ Video, compositing, review | 21:05 | Images done | Production done |
+| ④ Instagram scheduling | 22:15 | Production done | Scheduled |
+| ⑤ YouTube | 22:45 | Scheduled | YouTube scheduled |
 
 - An episode left in progress with no change for over 30 minutes is resumed.
 - An episode that can't be fixed is put on hold and reported.

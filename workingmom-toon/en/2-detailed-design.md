@@ -13,7 +13,7 @@ As of 2026-12-30. Written from the actual instructions.
 | Scope | Topic selection, script, images, review, scheduling, result record, analysis, alerts |
 | Basic design | F-01 to F-08 in the [Basic design: Tokyo Working Mom Toon](1-basic-design.md) |
 | Tests | [Test items: Tokyo Working Mom Toon](3-test-items.md) |
-| Revision | Version 1 (2026-12-30), script text rule in 4.2 changed (2027-01-01) |
+| Revision | Version 1 (2026-12-30), script text rule in 4.2 changed (2027-01-01), publishing days and schedule changed (2027-01-01) |
 
 ## 2. Modules and files
 
@@ -29,17 +29,17 @@ There is no program code; the instructions drive the connected tools.
 
 ## 3. Schedule
 
-All times are Japan time. Posts go out Mon/Wed/Fri at 06:00.
+All times are Japan time. Posts go out Wed/Fri at 06:00.
 
 | Session | Starts | Takes | Working | Done |
 | --- | --- | --- | --- | --- |
-| 1 Script | Mon/Wed/Sat 22:00 | New episode | 대본중 | 대본완료 |
-| 2 Images | Daily 22:30 except Fri | 대본완료 | 이미지중 | 이미지완료 |
-| 3 Review | Daily 23:10 except Fri | 이미지완료 | 검수중 | 검수완료 |
-| 4 Scheduling | Daily 23:35 except Fri | 검수완료 | 예약중 | 예약됨 |
-| 5 Record | Mon/Wed/Fri 06:30 | 예약됨, 게시됨 | (unchanged) | 게시됨 |
+| 1 Script | Mon/Wed 20:00 | New episode | 대본중 | 대본완료 |
+| 2 Images | Sun/Mon/Wed 20:30 | 대본완료 | 이미지중 | 이미지완료 |
+| 3 Review | Sun/Mon/Wed 21:20 | 이미지완료 | 검수중 | 검수완료 |
+| 4 Scheduling | Sun/Mon/Wed 21:45 | 검수완료 | 예약중 | 예약됨 |
+| 5 Record | Sun/Wed 22:15 | 예약됨, 게시됨 | (unchanged) | 게시됨 |
 
-State values are stored in Korean. Sunday, Tuesday and Thursday nights are slack for unfinished episodes. A working episode with no file change for 30 minutes counts as stopped.
+State values are stored in Korean. Sunday night is slack for unfinished episodes. A working episode with no file change for 30 minutes counts as stopped.
 
 ```mermaid
 stateDiagram-v2
@@ -98,7 +98,7 @@ Doubtful means failed. The first failure goes back to the relevant step; the sec
 
 1. Confirms earlier scheduled posts went out.
 2. Channel name must match exactly and be connected.
-3. Picks the earliest free Mon/Wed/Fri 06:00 at least 30 minutes ahead; no post if the same day or caption exists.
+3. Picks the earliest free Wed/Fri 06:00 at least 30 minutes ahead; no post if the same day or caption exists.
 4. Uploads images in order with alt text, schedules, then checks time, count and order.
 
 ### 4.6 Record and analysis (F-06, F-07)

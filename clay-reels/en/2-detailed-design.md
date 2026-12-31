@@ -13,7 +13,7 @@ As of 2026-12-30. Written from the actual instructions and scripts.
 | Scope | From script to scheduling, episode record and weekly suggestions |
 | Basic design | F-01 to F-09 in the [Basic design: Seven Dwarfs clay workout reels](1-basic-design.md) |
 | Tests | [Test items: Seven Dwarfs clay workout reels](3-test-items.md) |
-| Revision | Version 1 (2026-12-30) |
+| Revision | Version 1 (2026-12-30), schedule in section 3 changed (2027-01-01) |
 
 ## 2. Modules and files
 
@@ -35,15 +35,15 @@ Each session reads only CLAUDE.md and its own step file.
 
 | Session | Starts (Tue/Thu/Sat) | Takes | Working | Done |
 | --- | --- | --- | --- | --- |
-| 1 Script | 05:00 | New episode | 대본중 | 대본완료 |
-| 2 Images | 05:20 | 대본완료 | 이미지중 | 이미지완료 |
-| 3 Video and check | 06:05 | 이미지완료 | 영상중 | 제작완료 |
-| 4 Instagram | 07:00 | 제작완료 | 예약중 | 예약됨 |
-| 5 YouTube and record | 07:30 | 예약됨, 게시됨 | youtube: 예약중 | youtube: 예약됨 |
+| 1 Script | 20:00 | New episode | 대본중 | 대본완료 |
+| 2 Images | 20:20 | 대본완료 | 이미지중 | 이미지완료 |
+| 3 Video and check | 21:05 | 이미지완료 | 영상중 | 제작완료 |
+| 4 Instagram | 22:15 | 제작완료 | 예약중 | 예약됨 |
+| 5 YouTube and record | 22:45 | 예약됨, 게시됨 | youtube: 예약중 | youtube: 예약됨 |
 
 State values are stored in Korean.
 
-<b>If a run is missed:</b> a working state with no file change for 30 minutes counts as stopped and is resumed. At 07:00 session 4 also takes over a stopped image or video step through to scheduling.
+<b>If a run is missed:</b> a working state with no file change for 30 minutes counts as stopped and is resumed. At 22:15 session 4 also takes over a stopped image or video step through to scheduling.
 
 ```mermaid
 stateDiagram-v2

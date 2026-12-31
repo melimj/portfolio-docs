@@ -16,7 +16,7 @@ Test items: [Test items: ohmymoney money carousels](3-test-items.md)
 | Audience | Company employees in their 20s and 30s working in Japan |
 | In scope | Script, image production, review, scheduling, schedule check, publishing record |
 | Out of scope | Investment advice or stock picks, using news media images or text, instant publishing, deleting posts, payments |
-| Publishing | 5 posts daily at 20:00 (Japan time) |
+| Publishing | One post each on Tue and Fri at 20:00 (Japan time), two a week |
 
 ## ② System configuration
 
@@ -29,7 +29,7 @@ flowchart LR
 
 | No. | Function | Description |
 | --- | --- | --- |
-| F-01 | Topic management | Topics by date; add 7 days' worth when running low. Up to one post a day on grants, refunds, perks and events that people lose out on if they don't know about them (nationwide only) |
+| F-01 | Topic management | Keep the topic list; add 8 topics (four weeks' worth) when fewer than 4 are left. Up to one post a week on grants, refunds, perks and events that people lose out on if they don't know about them (nationwide only) |
 | F-02 | Script writing | Draft from verified facts only, then check again |
 | F-03 | Image production | Put the script JSON into a template, output 4 pages, check overflow and overlap |
 | F-04 | Review | Check numbers, facts, text and rules, and save the result |
@@ -39,11 +39,13 @@ flowchart LR
 
 ## ④ Processing flow and schedule
 
-The scheduling job runs four times a day. Each run does the following in order.
+The scheduling job runs once a week, on Monday at 20:10, and does the following in order.
+
+On 2027-01-01 publishing went from five posts a day to two a week, and the job from four runs a day to one a week, so the PC only needs to be on in the evening and the free limits can be shared with the other projects.
 
 1. Read and save the scheduled and published status from Buffer
 2. Record failed posts without re-uploading them
-3. Write scripts so there are three days' worth (up to 5 per run)
+3. Write scripts to fill the empty Tue and Fri slots in the next 8 days (usually 3, at most 3 per run)
 4. Produce images
 5. Review only new or changed items
 6. Schedule as many as there are free slots (10)
