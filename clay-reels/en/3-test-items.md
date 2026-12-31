@@ -45,3 +45,4 @@ Organised by the function numbers in the [Basic design: Seven Dwarfs clay workou
 | T-10 | F-06, F-07 | Scheduling | Shown as scheduled for Tue, Thu or Sat 07:00, with no duplicate booking |
 | T-11 | F-08 | Episode record | No two rows for the same episode |
 | T-12 | F-09 | Weekly improvement proposal | Writes up to 3 suggestions from the last 7 days of records and changes no instructions |
+| T-13 | - | Shared quota ledger | A tool without enough quota is not used, and the generated amount is recorded (not yet verified in automated runs) |

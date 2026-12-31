@@ -90,3 +90,4 @@ The scheduling job runs four times a day. Each run does the following in order.
 - <b>Change detection:</b> if images or caption change after review, the post is not scheduled
 - <b>Retry limit:</b> up to 2 fixes and re-reviews after a fail, then hold the post
 - <b>Cost:</b> no payments, credit purchases or upgrades
+- <b>Shared quota ledger:</b> several projects share the same AI tool limits, so the remaining quota is checked before generating and usage is recorded afterwards. If it is not enough, the next tool in the order is used. If the ledger cannot run, the work continues and the report notes it

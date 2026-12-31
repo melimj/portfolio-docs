@@ -155,6 +155,9 @@ The table is searched for the episode number first; a row is added only if missi
 
 The next tool is used only when the previous one is out of quota or credits. Untested tools are skipped. Prompts forbid text and watermarks and spell out where hands and feet touch.
 
+- <b>Shared quota ledger:</b> several projects share the same AI tool limits, so the remaining quota is checked before generating and usage is recorded afterwards. If it is not enough, the next tool in the order is used. If the ledger cannot run, the work continues and the report notes it
+- The ledger script's over-limit check was tested on its own. Its behaviour in automated runs has not been verified yet.
+
 ## 8. Output specifications
 
 | Output | Specification |

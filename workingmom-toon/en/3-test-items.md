@@ -40,3 +40,4 @@ Organised by the function numbers in the [Basic design: Tokyo Working Mom Toon](
 | T-10 | F-06, F-07 | Engagement numbers | Recorded after 7 days with missing numbers left blank, then 3 improvements are noted for the next episode |
 | T-11 | F-01 | Choosing a story note | Uses the lowest-numbered waiting note and leaves its text unchanged |
 | T-12 | F-08 | Running out of notes | With no notes left, nothing is invented and a notification is sent |
+| T-13 | - | Shared quota ledger | A tool without enough quota is not used, and the generated amount is recorded (not yet verified in automated runs) |

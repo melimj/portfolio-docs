@@ -96,3 +96,4 @@ On publishing days (Tue, Thu, Sat) five sessions each start at a set time. They 
 - <b>Duplicate prevention:</b> check both the status file and the schedule list before scheduling. If the result is unclear, don't press again
 - <b>Stop conditions:</b> signed out, verification requested, screen differs from the instructions, review failed
 - <b>Safety:</b> no exercises for pregnancy, injury or illness, and none while driving or on stairs
+- <b>Shared quota ledger:</b> several projects share the same AI tool limits, so the remaining quota is checked before generating and usage is recorded afterwards. If it is not enough, the next tool in the order is used. If the ledger cannot run, the work continues and the report notes it

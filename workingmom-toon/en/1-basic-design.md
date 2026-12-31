@@ -96,3 +96,4 @@ Change note (2027-01-01): Each line used to be kept to about 15 characters to re
 - <b>Retry limit:</b> up to 3 redraws per page
 - <b>Stop conditions:</b> signed out, screen error, account name mismatch, safety filter
 - <b>Privacy:</b> family story notes are not copied to public pages
+- <b>Shared quota ledger:</b> several projects share the same AI tool limits, so the remaining quota is checked before generating and usage is recorded afterwards. If it is not enough, the next tool in the order is used. If the ledger cannot run, the work continues and the report notes it

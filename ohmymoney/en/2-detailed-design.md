@@ -118,6 +118,9 @@ Only posted items get a row, without duplicate numbers. Only confirmed metrics a
 
 Claude never reviews, even when it wrote the script. Buffer is used for scheduling and lookup, Notion for records.
 
+- <b>Shared quota ledger:</b> several projects share the same AI tool limits, so the remaining quota is checked before generating and usage is recorded afterwards. If it is not enough, the next tool in the order is used. If the ledger cannot run, the work continues and the report notes it
+- The ledger script's over-limit check was tested on its own. Its behaviour in automated runs has not been verified yet.
+
 ## 7. Output specifications
 
 | Output | Specification |
