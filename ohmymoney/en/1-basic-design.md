@@ -69,7 +69,7 @@ On 2027-01-01 publishing went from five posts a day to two a week, and the job f
 
 | Data | Holds |
 | --- | --- |
-| Topic schedule | Topics by date and primary sources |
+| Topic list | Topics and primary sources (dates are set by the posting slots) |
 | Script (JSON and record) | Text per page, verified facts, sources, check date, caption |
 | Publishing queue | Order and time |
 | Review result | Pass or fail, problem list, publishing time, file fingerprint |
