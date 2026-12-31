@@ -92,7 +92,7 @@ flowchart LR
 ## ⑨ 非機能・運用設計
 
 - <b>費用：</b>無料枠のみ。決済、クレジット購入、体験登録はしない
-- <b>ツールの順位：</b>画像はGoogle Flow → Manus → Firefly。動画はGoogle Flow → PC合成（アップ）→ 翌日のFlow → Firefly → Higgsfield（残りクレジットのみ）。ManusとFireflyは試験に通るまで自動実行で使わない
+- <b>ツールの順位：</b>画像はGoogle Flow → Firefly → Manus。動画はGoogle Flow → PC合成（アップ）→ 翌日のFlow → Firefly → Higgsfield（残りクレジットのみ）。ManusとFireflyは試験に通るまで自動実行で使わない
 - <b>重複防止：</b>予約前に状態ファイルと予約一覧の両方を確認。結果が不確かなら押し直さない
 - <b>停止条件：</b>ログアウト、認証の要求、画面が説明と違う、検収不合格
 - <b>安全：</b>妊娠・けが・病気に関する運動、運転中や階段上の動作は扱わない

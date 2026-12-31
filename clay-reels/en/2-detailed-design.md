@@ -149,7 +149,7 @@ The table is searched for the episode number first; a row is added only if missi
 | Task | Order |
 | --- | --- |
 | Script | Claude, then Gemini |
-| Images | Google Flow, Manus (untested), Firefly (untested), wait |
+| Images | Google Flow, Firefly (untested), Manus (untested), wait |
 | Video | Google Flow, still-image composite on PC (close-up only), Flow next day, Firefly (untested), remaining Higgsfield credits |
 | Music | Claude chooses, then Gemini |
 

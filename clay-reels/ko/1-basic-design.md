@@ -92,7 +92,7 @@ flowchart LR
 ## ⑨ 비기능·운영 설계
 
 - <b>비용:</b> 무료 한도만 사용. 결제, 크레딧 구매, 체험 등록을 하지 않음
-- <b>도구 순위:</b> 이미지는 Google Flow → Manus → Firefly, 영상은 Google Flow → PC 합성(클로즈업) → 다음 날 Flow → Firefly → Higgsfield(남은 크레딧만). Manus와 Firefly는 시험을 통과하기 전까지 자동 실행에서 건너뜀
+- <b>도구 순위:</b> 이미지는 Google Flow → Firefly → Manus, 영상은 Google Flow → PC 합성(클로즈업) → 다음 날 Flow → Firefly → Higgsfield(남은 크레딧만). Manus와 Firefly는 시험을 통과하기 전까지 자동 실행에서 건너뜀
 - <b>중복 방지:</b> 예약 전에 상태 파일과 예약 목록을 모두 확인. 결과가 불확실하면 다시 누르지 않음
 - <b>중단 조건:</b> 로그인 풀림, 인증 요청, 화면이 설명과 다름, 검수 불합격
 - <b>안전:</b> 임신, 부상, 질환 관련 운동과 운전 중·계단 위 동작은 다루지 않음

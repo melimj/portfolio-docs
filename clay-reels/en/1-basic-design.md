@@ -92,7 +92,7 @@ On publishing days (Tue, Thu, Sat) five sessions each start at a set time. They 
 ## ⑨ Non-functional and operations design
 
 - <b>Cost:</b> free limits only. No payments, credit purchases or trial sign-ups
-- <b>Tool order:</b> images Google Flow → Manus → Firefly; video Google Flow → PC compositing (close-ups) → Flow the next day → Firefly → Higgsfield (remaining credits only). Manus and Firefly are skipped in automated runs until they pass a test
+- <b>Tool order:</b> images Google Flow → Firefly → Manus; video Google Flow → PC compositing (close-ups) → Flow the next day → Firefly → Higgsfield (remaining credits only). Manus and Firefly are skipped in automated runs until they pass a test
 - <b>Duplicate prevention:</b> check both the status file and the schedule list before scheduling. If the result is unclear, don't press again
 - <b>Stop conditions:</b> signed out, verification requested, screen differs from the instructions, review failed
 - <b>Safety:</b> no exercises for pregnancy, injury or illness, and none while driving or on stairs

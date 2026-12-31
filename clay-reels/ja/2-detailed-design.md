@@ -149,7 +149,7 @@ stateDiagram-v2
 | 作業 | 順番 |
 | --- | --- |
 | 台本 | Claude → Gemini |
-| 画像 | Google Flow → Manus（未検証） → Firefly（未検証） → 待機 |
+| 画像 | Google Flow → Firefly（未検証） → Manus（未検証） → 待機 |
 | 動画 | Google Flow → PCで静止画合成（アップのみ） → 翌日のFlow → Firefly（未検証） → Higgsfieldの残りクレジット |
 | BGM | Claudeが選ぶ → Gemini |
 

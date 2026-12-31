@@ -147,7 +147,7 @@ stateDiagram-v2
 | 작업 | 순서 |
 | --- | --- |
 | 대본 | Claude → Gemini |
-| 이미지 | Google Flow → Manus(시험 전) → Firefly(시험 전) → 대기 |
+| 이미지 | Google Flow → Firefly(시험 전) → Manus(시험 전) → 대기 |
 | 영상 | Google Flow → PC 정지 이미지 합성(클로즈업만) → 다음 날 Flow → Firefly(시험 전) → Higgsfield 남은 크레딧 |
 | 배경음악 | Claude 선택 → Gemini |
 
