@@ -4,7 +4,7 @@
 
 # Test items: Songi's Bedtime Stories
 
-Automated tests cover the video assembly program, and the story and pictures are checked against the script. The first video has not been made yet, so checks on a finished video are still to come.
+Automated tests cover the video assembly program, and the story and pictures are checked against the script. The first video is being assembled, so checks on the finished video are still to come.
 
 ## At a glance
 

@@ -47,7 +47,7 @@ flowchart LR
 | ① Story, ② Review | Story ideas | Text and picture description per scene | Done. A person chose from several ideas |
 | ③ Pictures | Picture descriptions, reference art | One picture per scene | All 13 done |
 | ④ Narration | Text per scene | One audio file per scene | All 13 done, about 2 min 10 s |
-| ⑤ Video assembly | Pictures, audio, text | Wide and tall videos | Not started |
+| ⑤ Video assembly | Pictures, audio, text | Wide and tall videos | In progress |
 | ⑥ Video review | Finished videos | Review result | Not started |
 | ⑦ Upload preparation | Finished videos | Title, description, thumbnail | Templates only |
 
