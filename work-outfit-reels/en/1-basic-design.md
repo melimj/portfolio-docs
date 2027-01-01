@@ -13,7 +13,7 @@ As of 2027-01-02. The design, programs and stage instructions are written, and o
 | Purpose | Outfit reels that working women in their 30s and 40s can use straight away when choosing what to wear to the office |
 | Scope | Product research, planning, illustration, reel assembly, review, scheduling |
 | Out of scope | Menswear, photo-realistic people, prices, replying to comments or DMs, ads |
-| Posting | Planned: Mon, Wed, Fri at 07:00 Japan time. Monotone on Mon and Wed, a statement look on Fri |
+| Posting | Planned: Mon, Wed, Fri at 07:00 Japan time. Calm monotone on Mon, a bright tone on Wed, a statement look on Fri |
 
 ## ② System diagram (planned)
 
@@ -42,7 +42,7 @@ flowchart LR
 | --- | --- |
 | Design and implementation plan | Written |
 | Sample reel | One approved |
-| Programs for status, checks and reel assembly | Written, 41 automated tests pass |
+| Programs for status, checks and reel assembly | Written, 45 automated tests pass |
 | Stage instructions | Written; research to assembly tried once |
 | Scheduled tasks | Five registered, no unattended run yet |
 | Account and real posts | Not started |

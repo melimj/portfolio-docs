@@ -42,6 +42,7 @@ flowchart LR
 ### 3.1 Research and planning (F-01, F-02)
 
 - The research stage first gets three statement-look candidates; the planning stage picks one from confirmed products.
+- The three posts are a calm monotone (Mon, at most one black item), a bright tone (Wed, no black) and a statement look (Fri); the program checks the number of black items.
 - A product that cannot be confirmed on its official page is not used.
 - With fewer than three confirmed items, that post is not made and this is reported.
 - The program checks that a statement colour or print is not repeated within 8 weeks. For titles (8 weeks) and hairstyles (4 weeks) the program lists recent ones and the instructions forbid repeats.

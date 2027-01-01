@@ -4,7 +4,7 @@
 
 # Test items: Work outfit reels
 
-As of 2027-01-02. The programs pass 41 automated tests, and three reels were made with real products and checked on screen. Scheduling on an account and unattended runs are still to come.
+As of 2027-01-02. The programs pass 45 automated tests, and three reels were made with real products and checked on screen. Scheduling on an account and unattended runs are still to come.
 
 ## Test items
 
@@ -20,3 +20,4 @@ As of 2027-01-02. The programs pass 41 automated tests, and three reels were mad
 | T-08 | F-07 | Scheduling | A reviewed reel is scheduled exactly once | Automated test only for not processing twice; real scheduling not run |
 | T-09 | F-08 | Stage order | No stage is skipped and past dates are not scheduled | Automated test |
 | T-10 | F-08 | Unattended run | Research through scheduling runs without a person | Not run |
+| T-11 | F-02 | Tone mix | At most one black item on Mon, none on Wed, a statement look on Fri | Automated test; no reel made under this rule yet |
