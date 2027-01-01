@@ -4,15 +4,15 @@
 
 # Test items: Seven Dwarfs clay workout reels
 
-These videos teach exercises, so an episode with a major problem, such as a wrong exercise or a risky pose, is not posted. Small differences in images and video are noted and passed (criteria changed on 2027-01-02).
+These videos teach exercises, so an episode that fails review is not posted.
 
 ## What is checked at each step
 
 | Step | What is checked |
 | --- | --- |
 | Script | Whether the right muscle moves, whether it is safe in that place, no exaggeration |
-| Images | Side by side with the character sheet: recognisably the same character, right posture, no visibly broken faces or limbs |
-| Video clips | The body does not float and joints are not visibly broken, and the movement matches the intended exercise |
+| Images | Face, hat, clothes, number of hands and feet and posture, side by side with the character sheet |
+| Video clips | No floating feet or broken joints, and the movement matches the intended exercise |
 | Compositing | All scenes appear, text does not cover faces or movements, captions match the movement, safe to follow |
 | Background music | A script plays the video to the end after the music is added |
 | Scheduling | Account name, 1080×1920, sound, scheduled time, no duplicate booking |
@@ -35,10 +35,10 @@ Organised by the function numbers in the [Basic design: Seven Dwarfs clay workou
 | --- | --- | --- | --- |
 | T-01 | F-01 | Muscles used and movement description | Matches the muscles actually used |
 | T-02 | F-01 | Safety in that place, and wording | No risky situations or banned wording |
-| T-03 | F-02 | Comparison with the reference character sheet | Recognisably the same character, right posture, no visibly broken faces or limbs |
-| T-04 | F-03 | Movement in video clips | The body doesn't float, joints aren't visibly broken, and it matches the intended exercise |
+| T-03 | F-02 | Comparison with the reference character sheet | Face, hat, clothes, number of hands and feet, and posture are right |
+| T-04 | F-03 | Movement in video clips | Feet don't float, joints don't bend wrongly, and it matches the intended exercise |
 | T-05 | F-04 | Scene structure | All scenes appear in order |
-| T-06 | F-04 | Captions | Readable, don't largely cover the face or movement, and don't contradict the action |
+| T-06 | F-04 | Captions | Don't cover the face or movement, and match the action |
 | T-07 | F-04 | Background music | Plays to the end once added to the video, and the caption credits the source |
 | T-08 | F-05 | Safety when copied | Safe to follow. If not, it isn't posted |
 | T-09 | F-06, F-07 | Account and file | Account name, 1080×1920 and sound are correct |

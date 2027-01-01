@@ -97,6 +97,5 @@ On 2027-01-01 production moved from the morning to the evening, so the PC only n
 - <b>Tool order:</b> images Google Flow → Firefly → Manus; video Google Flow → PC compositing (close-ups) → Flow the next day → Firefly → Higgsfield (remaining credits only). Manus and Firefly are skipped in automated runs until they pass a test
 - <b>Duplicate prevention:</b> check both the status file and the schedule list before scheduling. If the result is unclear, don't press again
 - <b>Stop conditions:</b> signed out, verification requested, screen differs from the instructions, review failed
-- <b>Quality:</b> only major image and video problems fail; small differences are noted and passed. A wrong exercise or a risky pose always fails
 - <b>Safety:</b> no exercises for pregnancy, injury or illness, and none while driving or on stairs
 - <b>Shared quota ledger:</b> several projects share the same AI tool limits, so the remaining quota is checked before generating and usage is recorded afterwards. If it is not enough, the next tool in the order is used. If the ledger cannot run, the work continues and the report notes it

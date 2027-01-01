@@ -92,7 +92,7 @@ stateDiagram-v2
 
 ### 4.5 Check (F-05)
 
-The check sheet is used to look for missing scenes, text covering the face or movement, cropped close-ups, caption timing and safety of imitating the pose. Only major problems fail: a different exercise or risky pose, visibly broken joints, faces or limbs, a clearly different character, missing scenes or sound, and wrong or unreadable text. Small differences such as slight glow spill or a slightly cropped close-up are noted and passed. If unfixable, the episode is put on hold.
+The check sheet is used to look for missing scenes, text covering the face or movement, cropped close-ups, caption timing and safety of imitating the pose. If unfixable, the episode is put on hold.
 
 ### 4.6 Instagram scheduling (F-06)
 
