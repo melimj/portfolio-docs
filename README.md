@@ -1,8 +1,8 @@
 # portfolio-docs
 
-개인 프로젝트 5개의 기본설계서, 상세설계서, 테스트 항목입니다.  
-個人プロジェクト5件の基本設計書・詳細設計書・テスト項目です。  
-Basic design, detailed design and test items for five personal projects.
+개인 프로젝트 6개의 기본설계서, 상세설계서, 테스트 항목입니다.  
+個人プロジェクト6件の基本設計書・詳細設計書・テスト項目です。  
+Basic design, detailed design and test items for six personal projects.
 
 2027-01-01
 
@@ -15,6 +15,7 @@ Basic design, detailed design and test items for five personal projects.
 | 도쿄 워킹맘툰 | [기본설계서](workingmom-toon/ko/1-basic-design.md) | [상세설계서](workingmom-toon/ko/2-detailed-design.md) | [테스트 항목](workingmom-toon/ko/3-test-items.md) |
 | ohmymoney 경제 카드뉴스 | [기본설계서](ohmymoney/ko/1-basic-design.md) | [상세설계서](ohmymoney/ko/2-detailed-design.md) | [테스트 항목](ohmymoney/ko/3-test-items.md) |
 | 송이네 잠자리동화 | [기본설계서](songi-bedtime-stories/ko/1-basic-design.md) | [상세설계서](songi-bedtime-stories/ko/2-detailed-design.md) | [테스트 항목](songi-bedtime-stories/ko/3-test-items.md) |
+| 출근 코디 릴스 | [기본설계서](work-outfit-reels/ko/1-basic-design.md) | [상세설계서](work-outfit-reels/ko/2-detailed-design.md) | [테스트 항목](work-outfit-reels/ko/3-test-items.md) |
 
 ## 日本語
 
@@ -25,6 +26,7 @@ Basic design, detailed design and test items for five personal projects.
 | 東京ワーママ漫画 | [基本設計書](workingmom-toon/ja/1-basic-design.md) | [詳細設計書](workingmom-toon/ja/2-detailed-design.md) | [テスト項目](workingmom-toon/ja/3-test-items.md) |
 | ohmymoney 経済カードニュース | [基本設計書](ohmymoney/ja/1-basic-design.md) | [詳細設計書](ohmymoney/ja/2-detailed-design.md) | [テスト項目](ohmymoney/ja/3-test-items.md) |
 | ソンイのおやすみ童話 | [基本設計書](songi-bedtime-stories/ja/1-basic-design.md) | [詳細設計書](songi-bedtime-stories/ja/2-detailed-design.md) | [テスト項目](songi-bedtime-stories/ja/3-test-items.md) |
+| 通勤コーデリール | [基本設計書](work-outfit-reels/ja/1-basic-design.md) | [詳細設計書](work-outfit-reels/ja/2-detailed-design.md) | [テスト項目](work-outfit-reels/ja/3-test-items.md) |
 
 ## English
 
@@ -35,3 +37,4 @@ Basic design, detailed design and test items for five personal projects.
 | Tokyo Working Mom Toon | [Basic design](workingmom-toon/en/1-basic-design.md) | [Detailed design](workingmom-toon/en/2-detailed-design.md) | [Test items](workingmom-toon/en/3-test-items.md) |
 | ohmymoney money carousels | [Basic design](ohmymoney/en/1-basic-design.md) | [Detailed design](ohmymoney/en/2-detailed-design.md) | [Test items](ohmymoney/en/3-test-items.md) |
 | Songi's Bedtime Stories | [Basic design](songi-bedtime-stories/en/1-basic-design.md) | [Detailed design](songi-bedtime-stories/en/2-detailed-design.md) | [Test items](songi-bedtime-stories/en/3-test-items.md) |
+| Work outfit reels | [Basic design](work-outfit-reels/en/1-basic-design.md) | [Detailed design](work-outfit-reels/en/2-detailed-design.md) | [Test items](work-outfit-reels/en/3-test-items.md) |
