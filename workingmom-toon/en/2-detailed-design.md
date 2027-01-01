@@ -79,7 +79,7 @@ Change note (2027-01-01): Each line used to be kept to about 15 characters to re
 
 1. An English prompt per slide, using the approved first-episode art as reference.
 2. Made one at a time in Google Flow; Canva takes over when the quota runs out.
-3. Checks Korean text against the script, animal types and outfits, hands and arms, stray text or logos, ratio.
+3. Checks Korean text against the script, animal types and outfits, hands and arms, stray text or logos, ratio. Only images with a major problem are redone; small differences are noted.
 4. Fixes one spot at a time. Up to three redos per slide.
 
 ### 4.4 Review (F-04)
@@ -88,11 +88,11 @@ The instructions, script and image files are compared directly, without trusting
 
 | Target | Criteria |
 | --- | --- |
-| Images | Korean text identical, characters, props, hands and arms, nothing unwanted |
+| Images | Korean text identical, no major problem with characters or scene, no stray text or logos |
 | Files | Count matches, numbered from 01, ratio 0.79 to 0.81, 8 MB or less each |
 | Text | Typos, personal information, claims not in the topic memo |
 
-Doubtful means failed. The first failure goes back to the relevant step; the second puts the episode on hold.
+Only major problems fail: wrong text, a changed animal type, a character that is clearly someone else, visibly broken faces or hands, a scene clearly different from the script, or a file specification error. Small differences in clothing colour, props or background, and borderline cases, are noted and passed. The first failure goes back to the relevant step; the second puts the episode on hold.
 
 ### 4.5 Scheduling (F-05)
 

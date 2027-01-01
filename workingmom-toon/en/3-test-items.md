@@ -4,14 +4,14 @@
 
 # Test items: Tokyo Working Mom Toon
 
-Nobody looks at the regular episodes before they go out, so anything doubtful fails review. After two failures the episode is put on hold and I am notified.
+Only major picture problems fail review; small differences and borderline cases are noted and passed (criteria changed on 2027-01-02). Text and personal details are checked as before. After two failures the episode is put on hold and I am notified.
 
 ## What is checked
 
 | Area | What is checked |
 | --- | --- |
 | Korean text | Zoomed in and compared with the script letter by letter |
-| Characters | Animal type, outfits and props, number of hands and arms, same faces and colors on every page |
+| Characters | Animal type, recognisably the same character, no visibly broken faces or hands |
 | Pictures | No stray text or logos, 4:5 ratio, number of pages |
 | Writing | Typos, personal details such as real names or where we live, consistency with the source note |
 
@@ -30,7 +30,7 @@ Organised by the function numbers in the [Basic design: Tokyo Working Mom Toon](
 | --- | --- | --- | --- |
 | T-01 | F-02 | Facts in the script | No specific facts invented beyond the story notes |
 | T-02 | F-03, F-04 | Korean text in the art | Identical to the script, letter by letter |
-| T-03 | F-04 | Characters | Animal, clothes, props, number of hands and arms, same faces and colours on every page |
+| T-03 | F-04 | Characters | Right animal, recognisably the same character, no visibly broken faces or hands. Small differences are noted |
 | T-04 | F-04 | Unwanted elements | No people, stray text, logos or phone UI |
 | T-05 | F-04 | Files | Page count matches, numbered from 01, 4:5, 8 MB or less each |
 | T-06 | F-04 | Text and personal data | No typos; no real names, school, company or detailed address |

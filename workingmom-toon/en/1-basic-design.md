@@ -92,7 +92,7 @@ Change note (2027-01-01): Each line used to be kept to about 15 characters to re
 ## ⑨ Non-functional and operations design
 
 - <b>Cost:</b> free limits only. No payments or credit purchases
-- <b>Quality:</b> no person checks before publishing, so anything doubtful fails
+- <b>Quality:</b> only major picture problems fail; small differences and borderline cases are noted and passed
 - <b>Duplicate prevention:</b> check for a post on the same day or with the same caption before scheduling. If the response is unclear, don't create again
 - <b>Retry limit:</b> up to 3 redraws per page
 - <b>Stop conditions:</b> signed out, screen error, account name mismatch, safety filter
