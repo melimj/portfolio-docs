@@ -4,7 +4,7 @@ Basic design · [Detailed design](2-detailed-design.md) · [Test items](3-test-i
 
 # Basic design: Work outfit reels
 
-As of 2027-01-01. The design, one sample reel and the programs for status, checks and reel assembly are done. The stage instructions and scheduled tasks are not built yet, and nothing has been posted.
+As of 2027-01-01. The design, one sample reel the programs for status, checks and reel assembly, and the stage instructions are written. The instructions have not been run for real, the scheduled tasks are not set up, and nothing has been posted.
 
 ## ① Overview
 
@@ -42,8 +42,9 @@ flowchart LR
 | --- | --- |
 | Design and implementation plan | Written |
 | Sample reel | One approved |
-| Programs for status, checks and reel assembly | Written, 27 automated tests pass |
-| Stage instructions, scheduled tasks | Not started |
+| Programs for status, checks and reel assembly | Written, 38 automated tests pass |
+| Stage instructions | Written, not yet run |
+| Scheduled tasks | Not started |
 | Account and real posts | Not started |
 
 ## ⑤ Output design

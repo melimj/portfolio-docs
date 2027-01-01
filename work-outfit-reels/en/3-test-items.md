@@ -4,7 +4,7 @@
 
 # Test items: Work outfit reels
 
-As of 2027-01-01. One sample reel has been checked and the programs pass 27 automated tests. They have not been run with real products or a real account. The products in the sample are layout examples, not confirmed real products.
+As of 2027-01-01. One sample reel has been checked and the programs pass 38 automated tests. They have not been run with real products or a real account. The products in the sample are layout examples, not confirmed real products.
 
 ## Test items
 

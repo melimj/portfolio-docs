@@ -4,7 +4,7 @@
 
 # Detailed design: Work outfit reels
 
-As of 2027-01-01. This records the design and implementation plan. The codi programs below are built; the stage instructions are not.
+As of 2027-01-01. This records the design and implementation plan. The codi programs and the stage instructions are written; the instructions have not been run for real.
 
 ## 1. Modules and files
 
@@ -13,7 +13,7 @@ As of 2027-01-01. This records the design and implementation plan. The codi prog
 | codi/state.py | Weekly folder and status record | Exists |
 | codi/content.py | Check product and plan data, write captions | Exists |
 | codi/reel.py | Build videos with HyperFrames | Exists |
-| stages/ | Instructions for each stage | Planned |
+| stages/ | Instructions for each stage | Exists (not run) |
 | samples/reel.py | Generate the sample video | Exists |
 
 ## 2. Execution (planned)
@@ -41,9 +41,10 @@ flowchart LR
 
 ### 3.1 Research and planning (F-01, F-02)
 
+- The research stage first gets three statement-look candidates; the planning stage picks one from confirmed products.
 - A product that cannot be confirmed on its official page is not used.
 - With fewer than three confirmed items, that post is not made and this is reported.
-- The program checks that a statement colour or print is not repeated within 8 weeks. Titles (8 weeks) and hairstyles (4 weeks) are to be covered by the stage instructions.
+- The program checks that a statement colour or print is not repeated within 8 weeks. For titles (8 weeks) and hairstyles (4 weeks) the program lists recent ones and the instructions forbid repeats.
 - An item needs size M or L. Shoes and bags pass with a size in cm or FREE.
 
 ### 3.2 Illustration and assembly (F-03, F-04)
@@ -57,6 +58,7 @@ flowchart LR
 - Only serious problems fail: wrong product details, a price, unreadable text, a clearly broken face or hand, clothes unlike the item, a brand logo.
 - A post that fails twice is dropped and reported.
 - The scheduled list is checked first so nothing is scheduled twice.
+- Nothing is scheduled until the posting account is decided.
 
 ## 4. External services
 
