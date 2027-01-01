@@ -61,7 +61,7 @@ Works from the earliest empty Tue or Fri slot. With fewer than 4 unused valid to
 2. Only verified facts are given to GPT for a draft, run in an empty folder, read-only, without web search.
 For perks and events, the organiser's official page is the primary source. Only offers still valid the day after posting are used. Financial campaigns are described by their conditions only, with no encouragement to sign up or invest.
 
-3. Claude reviews with a checklist: numbers, reference date, source, terms, Japanese, length, no investment advice.
+3. Claude reviews with a checklist: numbers, reference date, source, terms, Japanese, length, no investment advice, a cover line understood at a glance, and a caption line that suggests whom to send it to.
 
 ### 4.3 Rendering (F-03)
 
