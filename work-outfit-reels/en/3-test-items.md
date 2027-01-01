@@ -4,13 +4,13 @@
 
 # Test items: Work outfit reels
 
-As of 2027-01-01. One sample reel has been checked and the programs pass 38 automated tests. They have not been run with real products or a real account. The products in the sample are layout examples, not confirmed real products.
+As of 2027-01-02. The programs pass 41 automated tests, and three reels were made with real products and checked on screen. Scheduling on an account and unattended runs are still to come.
 
 ## Test items
 
 | ID | Function | Test | Expected | Current |
 | --- | --- | --- | --- | --- |
-| T-01 | F-01 | Product check | Only products confirmed on official pages are used | Automated test rejects items without a check record; not run on real products |
+| T-01 | F-01 | Product check | Only products confirmed on official pages are used | Automated test rejects items without a check record; tried once on real products |
 | T-02 | F-02 | No repeats | Points, hairstyles and titles are not reused within the set period | Automated for point looks only; hair and titles not run |
 | T-03 | F-02 | Price | No price on screen or in the caption | Automated test; checked on screen |
 | T-04 | F-04 | Video format | 1080×1920, 11 seconds | Automated test |

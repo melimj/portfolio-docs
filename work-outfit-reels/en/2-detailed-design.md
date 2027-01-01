@@ -4,7 +4,7 @@
 
 # Detailed design: Work outfit reels
 
-As of 2027-01-01. This records the design and implementation plan. The codi programs and the stage instructions are written; the instructions have not been run for real.
+As of 2027-01-02. The codi programs and stage instructions are written, and research through reel assembly has been tried once. The scheduled tasks are registered but have not run yet.
 
 ## 1. Modules and files
 
@@ -13,7 +13,7 @@ As of 2027-01-01. This records the design and implementation plan. The codi prog
 | codi/state.py | Weekly folder and status record | Exists |
 | codi/content.py | Check product and plan data, write captions | Exists |
 | codi/reel.py | Build videos with HyperFrames | Exists |
-| stages/ | Instructions for each stage | Exists (not run) |
+| stages/ | Instructions for each stage | Exists (tried once) |
 | samples/reel.py | Generate the sample video | Exists |
 
 ## 2. Execution (planned)
@@ -30,7 +30,7 @@ Five sessions run in turn on Friday evening and make the next week's three reels
 
 A run from Friday to Sunday prepares the next week; a run from Monday to Thursday (making up a missed run) prepares the remaining days of this week.
 
-Stages 3 to 5 run once more at the same times on Saturday.
+Stages 2 to 5 run once more at the same times on Saturday.
 
 ```mermaid
 flowchart LR
@@ -45,13 +45,14 @@ flowchart LR
 - A product that cannot be confirmed on its official page is not used.
 - With fewer than three confirmed items, that post is not made and this is reported.
 - The program checks that a statement colour or print is not repeated within 8 weeks. For titles (8 weeks) and hairstyles (4 weeks) the program lists recent ones and the instructions forbid repeats.
-- An item needs size M or L. Shoes and bags pass with a size in cm or FREE.
+- An item needs size M or L. Shoes and bags pass with a size in cm or FREE. ZARA and H&M items are accepted regardless of size, because some of them have no M or L labels.
 
 ### 3.2 Illustration and assembly (F-03, F-04)
 
 - Pose and framing stay the same so the lines land in the right places.
 - Three or four items.
 - The title is two lines of Japanese, with no count, effect or price that the video does not show.
+- Images are saved as screen captures instead of through the download button, so nobody has to click a save dialog.
 
 ### 3.3 Review and scheduling (F-05 to F-07)
 
