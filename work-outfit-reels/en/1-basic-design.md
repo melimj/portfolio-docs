@@ -42,7 +42,7 @@ flowchart LR
 | --- | --- |
 | Design and implementation plan | Written |
 | Sample reel | One approved |
-| Programs for status, checks and reel assembly | Written, 48 automated tests pass |
+| Programs for status, checks and reel assembly | Written, 59 automated tests pass |
 | Stage instructions | Written; research to assembly tried once |
 | Scheduled tasks | Five registered, no unattended run yet |
 | Account and real posts | Not started |
@@ -51,7 +51,7 @@ flowchart LR
 
 | Item | Detail |
 | --- | --- |
-| Format | 1080×1920, 30fps, 11 seconds, no sound |
+| Format | 1080×1920, 30fps, 11 seconds, free background music (credited in the caption) |
 | Layout | Title at the top, full-body character on the left, items on the right, lines from points on the clothes to the items |
 | Motion | Items appear one by one, then three points |
 | Style | Watercolour illustration, late-20s impression, M to L body |

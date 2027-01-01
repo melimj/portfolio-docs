@@ -12,7 +12,8 @@ As of 2027-01-02. The codi programs and stage instructions are written, and rese
 | --- | --- | --- |
 | codi/state.py | Weekly folder and status record | Exists |
 | codi/content.py | Check product and plan data, write captions | Exists |
-| codi/reel.py | Build videos with HyperFrames | Exists |
+| codi/reel.py | Build videos with HyperFrames and add the music | Exists |
+| codi/music.py | List and fetch free background music | Exists |
 | stages/ | Instructions for each stage | Exists (tried once) |
 | samples/reel.py | Generate the sample video | Exists |
 
@@ -53,7 +54,8 @@ flowchart LR
 - Pose and framing stay the same so the lines land in the right places.
 - Three or four items.
 - The title is two lines of Japanese, with no count, effect or price that the video does not show.
-- The image tool's limit is shared with other projects, so drawing starts only after the priority project has finished its images and video. When the limit is reached, ChatGPT image generation is used.
+- The image tool's limit is shared with other projects, so drawing starts only after the priority project has finished its images and video. When the Nano Banana 3 limit is reached, Nano Banana 2.1 is used, and after that ChatGPT image generation.
+- GPT picks the background music from a list of free tracks (Kevin MacLeod, CC BY 4.0). The program leaves out tracks used in the last 8 weeks, skips the silence at the start, uses 11 seconds and fades the end. The credit goes at the end of the caption.
 - Images are saved as screen captures instead of through the download button, so nobody has to click a save dialog.
 
 ### 3.3 Review and scheduling (F-05 to F-07)
@@ -71,12 +73,13 @@ flowchart LR
 | Gemini, GPT, Claude | Research |
 | Google Flow, ChatGPT images | Illustration |
 | HyperFrames | Render HTML to video |
-| Meta Business Suite | Schedule reels (not yet checked with a real account) |
+| incompetech.com | Free background music (CC BY 4.0) |
+| Meta Business Suite | Schedule reels (checked up to the create screen on a real account; scheduling not yet checked) |
 
 ## 5. Test mapping
 
 | Processing | Tests |
 | --- | --- |
 | Research and planning | T-01 to T-03 |
-| Assembly | T-04 to T-07 |
+| Assembly | T-04 to T-07, T-13 |
 | Scheduling and handover | T-08 to T-10 |
