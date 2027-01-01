@@ -4,15 +4,15 @@
 
 # Detailed design: Work outfit reels
 
-As of 2027-01-01. This records the design and implementation plan. Apart from the sample assembly script, the programs below are not built yet.
+As of 2027-01-01. This records the design and implementation plan. The codi programs below are built; the stage instructions are not.
 
 ## 1. Modules and files
 
 | File | Role | Status |
 | --- | --- | --- |
-| codi/state.py | Weekly folder and status record | Planned |
-| codi/content.py | Check product and plan data, write captions | Planned |
-| codi/reel.py | Build videos with HyperFrames | Planned |
+| codi/state.py | Weekly folder and status record | Exists |
+| codi/content.py | Check product and plan data, write captions | Exists |
+| codi/reel.py | Build videos with HyperFrames | Exists |
 | stages/ | Instructions for each stage | Planned |
 | samples/reel.py | Generate the sample video | Exists |
 
@@ -28,6 +28,8 @@ Five sessions run in turn on Friday evening and make the next week's three reels
 | 22:00 | Assembly and review |
 | 22:30 | Scheduling |
 
+A run from Friday to Sunday prepares the next week; a run from Monday to Thursday (making up a missed run) prepares the remaining days of this week.
+
 Stages 3 to 5 run once more at the same times on Saturday.
 
 ```mermaid
@@ -41,7 +43,8 @@ flowchart LR
 
 - A product that cannot be confirmed on its official page is not used.
 - With fewer than three confirmed items, that post is not made and this is reported.
-- A statement colour or print and a title are not repeated within 8 weeks, a hairstyle not within 4.
+- The program checks that a statement colour or print is not repeated within 8 weeks. Titles (8 weeks) and hairstyles (4 weeks) are to be covered by the stage instructions.
+- An item needs size M or L. Shoes and bags pass with a size in cm or FREE.
 
 ### 3.2 Illustration and assembly (F-03, F-04)
 
