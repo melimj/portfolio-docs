@@ -25,8 +25,8 @@ Five sessions run in turn on Friday evening and make the next week's three reels
 | 20:10 | Research |
 | 20:40 | Planning |
 | 21:10 | Illustration |
-| 22:00 | Assembly and review |
-| 22:30 | Scheduling |
+| 22:00, 23:00 | Assembly and review |
+| 22:30, 23:30 | Scheduling |
 
 A run from Friday to Sunday prepares the next week; a run from Monday to Thursday (making up a missed run) prepares the remaining days of this week.
 
@@ -53,6 +53,7 @@ flowchart LR
 - Pose and framing stay the same so the lines land in the right places.
 - Three or four items.
 - The title is two lines of Japanese, with no count, effect or price that the video does not show.
+- The image tool's limit is shared with other projects, so drawing starts only after the priority project has finished its images and video. When the limit is reached, ChatGPT image generation is used.
 - Images are saved as screen captures instead of through the download button, so nobody has to click a save dialog.
 
 ### 3.3 Review and scheduling (F-05 to F-07)
@@ -68,7 +69,7 @@ flowchart LR
 | --- | --- |
 | GPT, Claude | Ideas and text |
 | Gemini, GPT, Claude | Research |
-| Google Flow | Illustration |
+| Google Flow, ChatGPT images | Illustration |
 | HyperFrames | Render HTML to video |
 | Meta Business Suite | Schedule reels (not yet checked with a real account) |
 

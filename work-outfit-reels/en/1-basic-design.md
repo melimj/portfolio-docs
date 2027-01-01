@@ -42,7 +42,7 @@ flowchart LR
 | --- | --- |
 | Design and implementation plan | Written |
 | Sample reel | One approved |
-| Programs for status, checks and reel assembly | Written, 45 automated tests pass |
+| Programs for status, checks and reel assembly | Written, 48 automated tests pass |
 | Stage instructions | Written; research to assembly tried once |
 | Scheduled tasks | Five registered, no unattended run yet |
 | Account and real posts | Not started |
