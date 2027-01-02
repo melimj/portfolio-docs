@@ -74,7 +74,7 @@ flowchart LR
 | Google Flow, ChatGPT 이미지 | 그림 |
 | HyperFrames | HTML을 영상으로 렌더 |
 | incompetech.com | 무료 배경음악 (CC BY 4.0) |
-| Meta Business Suite | 릴스 예약 (실제 계정에서 작성 화면까지 확인, 예약은 확인 전) |
+| Meta Business Suite | 릴스 예약 (실제 계정에서 3편을 예약하고 예약 목록에서 확인) |
 
 ## 5. 테스트 대응표
 

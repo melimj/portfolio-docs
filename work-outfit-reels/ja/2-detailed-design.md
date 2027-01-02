@@ -74,7 +74,7 @@ flowchart LR
 | Google Flow、ChatGPT画像生成 | イラスト |
 | HyperFrames | HTMLから動画を書き出す |
 | incompetech.com | 無料BGM（CC BY 4.0） |
-| Meta Business Suite | リールの予約（実際のアカウントで作成画面まで確認、予約は未確認） |
+| Meta Business Suite | リールの予約（実際のアカウントで3本を予約し、予約一覧で確認） |
 
 ## 5. テスト対応表
 

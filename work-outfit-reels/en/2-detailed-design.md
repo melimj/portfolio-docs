@@ -74,7 +74,7 @@ flowchart LR
 | Google Flow, ChatGPT images | Illustration |
 | HyperFrames | Render HTML to video |
 | incompetech.com | Free background music (CC BY 4.0) |
-| Meta Business Suite | Schedule reels (checked up to the create screen on a real account; scheduling not yet checked) |
+| Meta Business Suite | Schedule reels (three reels scheduled on a real account and confirmed in the scheduled list) |
 
 ## 5. Test mapping
 

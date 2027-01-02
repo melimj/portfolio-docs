@@ -45,7 +45,7 @@ flowchart LR
 | Programs for status, checks and reel assembly | Written, 59 automated tests pass |
 | Stage instructions | Written; research to assembly tried once |
 | Scheduled tasks | Five registered, no unattended run yet |
-| Account and real posts | Not started |
+| Account and real posts | Account ready and three reels scheduled; nothing posted yet |
 
 ## ⑤ Output design
 
