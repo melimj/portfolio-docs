@@ -45,15 +45,15 @@ flowchart LR
 - Before any ideas, GPT opens and reads the five newest articles on each of three fashion magazine sites (VOGUE JAPAN, ELLE Korea, W Korea). Articles that look like advertising are left out, and only the general direction is used. One trial opened all 15; this has not been confirmed in an automated run.
 - The research stage first gets three statement-look candidates; the planning stage picks one from confirmed products.
 - The three posts are a calm monotone (Mon, at most one black item), a bright tone (Wed, no black) and a statement look (Fri); the program checks the number of black items.
-- A product that cannot be confirmed on its official page is not used.
+- A product that cannot be confirmed on its official page is not used. One exception: if clothing found in a magazine article is not on the shopping sites, at most one such item a week is used under the brand named in the article, and the caption names the magazine.
 - With fewer than three confirmed items, that post is not made and this is reported.
 - The program checks that a statement colour or print is not repeated within 8 weeks. For titles (8 weeks) and hairstyles (4 weeks) the program lists recent ones and the instructions forbid repeats.
-- An item needs size M or L. Shoes and bags pass with a size in cm or FREE. ZARA and H&M items are accepted regardless of size, because some of them have no M or L labels.
+- Size is not checked. Clothes that fit the plan are used even without M or L.
 
 ### 3.2 Illustration and assembly (F-03, F-04)
 
 - Pose and framing stay the same so the lines land in the right places.
-- Three or four items.
+- Three or four clothes and shoes plus one accessory: a bag, necklace, earrings, belt, scarf or hat. The three posts of a week use different kinds. The program checks the count and the kinds.
 - The title is two lines of Japanese, with no count, effect or price that the video does not show.
 - The image tool's limit is shared with other projects, so drawing starts only after the priority project has finished its images and video. When the Nano Banana 3 limit is reached, Nano Banana 2.1 is used, and after that ChatGPT image generation.
 - GPT picks the background music from a list of free tracks (Kevin MacLeod, CC BY 4.0). The program leaves out tracks used in the last 8 weeks, skips the silence at the start, uses 11 seconds and fades the end. The credit goes at the end of the caption.
@@ -81,6 +81,6 @@ flowchart LR
 
 | Processing | Tests |
 | --- | --- |
-| Research and planning | T-01 to T-03 |
-| Assembly | T-04 to T-07, T-13 |
+| Research and planning | T-01 to T-03, T-11 |
+| Assembly | T-04 to T-07, T-13, T-14 |
 | Scheduling and handover | T-08 to T-10 |

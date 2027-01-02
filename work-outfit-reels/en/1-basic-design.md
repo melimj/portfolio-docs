@@ -27,8 +27,8 @@ flowchart LR
 
 | ID | Function | Description |
 | --- | --- | --- |
-| F-01 | Product research | Find candidates at ZARA, H&M, BEAMS, GU and UNIQLO and confirm name, number, colour and M or L sizes on the official product page. ZOZOTOWN women's M and L tops, skirts, dresses and trousers are also covered, and the card shows the product's own brand |
-| F-02 | Outfit planning | Theme, items, title and three points. Statement looks alternate between colour and print |
+| F-01 | Product research | Find candidates at ZARA, H&M, BEAMS, GU and UNIQLO and confirm name, number and colour on the official product page. Size is not checked. ZOZOTOWN women's tops, skirts, dresses, trousers and accessories are also covered, and the card shows the product's own brand |
+| F-02 | Outfit planning | Theme, clothes and shoes plus one accessory, title and three points. Statement looks alternate between colour and print |
 | F-03 | Illustration | A full-body picture of one recurring character and pictures of the items. Hair and glasses change each time |
 | F-04 | Reel assembly | Place pictures, text and lines linking clothes to items in a 9:16 video |
 | F-05 | Review | Check product details, that there is no price, and for serious problems in text and pictures |
@@ -42,7 +42,7 @@ flowchart LR
 | --- | --- |
 | Design and implementation plan | Written |
 | Sample reel | One approved |
-| Programs for status, checks and reel assembly | Written, 59 automated tests pass |
+| Programs for status, checks and reel assembly | Written, 67 automated tests pass |
 | Stage instructions | Written; research to assembly tried once |
 | Scheduled tasks | Five registered, no unattended run yet |
 | Account and real posts | Account ready and three reels scheduled; nothing posted yet |

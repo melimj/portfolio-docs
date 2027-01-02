@@ -4,13 +4,13 @@
 
 # Test items: Work outfit reels
 
-As of 2027-01-02. The programs pass 59 automated tests, and three reels were made with real products and checked on screen. Those three were scheduled on a real account and confirmed in the scheduled list. Unattended runs are still to come.
+As of 2027-01-02. The programs pass 67 automated tests, and three reels were made with real products and checked on screen. Those three were scheduled on a real account and confirmed in the scheduled list. Unattended runs are still to come.
 
 ## Test items
 
 | ID | Function | Test | Expected | Current |
 | --- | --- | --- | --- | --- |
-| T-01 | F-01 | Product check | Only products confirmed on official pages are used | Automated test rejects items without a check record; tried once on real products |
+| T-01 | F-01 | Product check | Only products confirmed on official pages are used; at most one item a week from a magazine article | Automated test rejects items without a check record; tried once on real products |
 | T-02 | F-02 | No repeats | Points, hairstyles and titles are not reused within the set period | Automated for point looks only; hair and titles not run |
 | T-03 | F-02 | Price | No price on screen or in the caption | Automated test; checked on screen |
 | T-04 | F-04 | Video format | 1080×1920, 11 seconds | Automated test |
@@ -23,3 +23,4 @@ As of 2027-01-02. The programs pass 59 automated tests, and three reels were mad
 | T-11 | F-02 | Tone mix | At most one black item on Mon, none on Wed, a statement look on Fri | Automated test; no reel made under this rule yet |
 | T-12 | F-03 | Image tool order | Drawing does not start while the priority project is in production | Automated test of the check command only; scheduled run not done yet |
 | T-13 | F-04, F-06 | Background music | Sound starts at once and fades at the end, the credit is in the caption, and tracks used in the last 8 weeks are refused | Automated test |
+| T-14 | F-02, F-04 | Accessories | One accessory per post, kinds differ within a week, and five items fit on screen | Automated test; layout checked with a stand-in picture. No real accessory drawing yet |
