@@ -42,6 +42,7 @@ flowchart LR
 
 ### 3.1 Research and planning (F-01, F-02)
 
+- Before any ideas, GPT opens and reads the five newest articles on each of three fashion magazine sites (VOGUE JAPAN, ELLE Korea, W Korea). Articles that look like advertising are left out, and only the general direction is used. One trial opened all 15; this has not been confirmed in an automated run.
 - The research stage first gets three statement-look candidates; the planning stage picks one from confirmed products.
 - The three posts are a calm monotone (Mon, at most one black item), a bright tone (Wed, no black) and a statement look (Fri); the program checks the number of black items.
 - A product that cannot be confirmed on its official page is not used.
